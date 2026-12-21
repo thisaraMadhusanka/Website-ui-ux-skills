@@ -1,0 +1,6 @@
+node_modules/
+.claude/
+.cursor/
+.agents/
+*.tgz
+.DS_Store
