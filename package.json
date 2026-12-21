@@ -1,1 +1,42 @@
-{"author":"Madhusanka","bin":{"webdesign-ui-ux-skill":"cli.js"},"description":"134 installable web design, UI and UX skills for AI coding agents — colour palettes, font pairing, design systems, WebGL heroes, scroll effects, micro-interactions and security audit. Type / to use.","engines":{"node":">=18"},"files":["cli.js","manifest.json","skills","README.md","LICENSE"],"keywords":["claude-code","agent-skills","web-design","ui","ux","color-palette","font-pairing","design-system","webgl","gsap","threejs","micro-interactions"],"license":"MIT","name":"webdesign-ui-ux-skill","version":"1.0.0"}
+{
+  "author": "Madhusanka",
+  "bin": {
+    "webdesign-ui-ux-skill": "cli.js"
+  },
+  "description": "134 installable web design, UI and UX skills for AI coding agents \u2014 colour palettes, font pairing, design systems, WebGL heroes, scroll effects, micro-interactions and security audit. Type / to use.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "cli.js",
+    "manifest.json",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude-code",
+    "agent-skills",
+    "web-design",
+    "ui",
+    "ux",
+    "color-palette",
+    "font-pairing",
+    "design-system",
+    "webgl",
+    "gsap",
+    "threejs",
+    "micro-interactions"
+  ],
+  "license": "MIT",
+  "name": "webdesign-ui-ux-skill",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thisaraMadhusanka/Website-ui-ux-skills.git"
+  },
+  "homepage": "https://github.com/thisaraMadhusanka/Website-ui-ux-skills#readme",
+  "bugs": {
+    "url": "https://github.com/thisaraMadhusanka/Website-ui-ux-skills/issues"
+  }
+}

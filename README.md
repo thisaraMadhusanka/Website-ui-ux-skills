@@ -1,6 +1,6 @@
 # webdesign-ui-ux-skill
 
-![license](https://img.shields.io/badge/license-MIT-blue) ![skills](https://img.shields.io/badge/skills-134-brightgreen)
+[![npm](https://img.shields.io/npm/v/webdesign-ui-ux-skill)](https://www.npmjs.com/package/webdesign-ui-ux-skill) ![license](https://img.shields.io/badge/license-MIT-blue) ![skills](https://img.shields.io/badge/skills-134-brightgreen)
 
 **134 web design, UI and UX skills for AI coding agents** — Claude Code, Cursor and Codex. Every skill is a standalone `SKILL.md` with researched design tokens, a complete working recipe, mobile/touch replacement, accessibility (`prefers-reduced-motion`) behaviour and performance budgets. Install once, then type `/` in your agent and pick a skill.
 
