@@ -1,6 +1,6 @@
 ---
 name: dot-matrix-icons
-description: "Build dot-matrix icons \u2014 feature-card icons constructed from a 16x16 dot grid over a faint matrix bed (off-dots at 8-14% opacity), blooming in by distance-from-centre stagger (total under 0.9s, slight back-out overshoot) once on scroll into view, then morphing to a second icon on hover/focus by grid index (same 256 dots grow/shrink between shapes, 0.45s). Use for 4-6 feature, service or empty-state icons at 56px and up with a text label carrying the meaning; never for nav/tab glyphs, icon-only controls, or meaning carried by dots alone."
+description: Build dot-matrix icons — feature-card icons constructed from a 16x16 dot grid over a faint matrix bed (off-dots at 8-14% opacity), blooming in by distance-from-centre stagger (total under 0.9s, slight back-out overshoot) once on scroll into view, then morphing to a second icon on hover/focus by grid index (same 256 dots grow/shrink between shapes, 0.45s). Use for 4-6 feature, service or empty-state icons at 56px and up with a text label carrying the meaning; never for nav/tab glyphs, icon-only controls, or meaning carried by dots alone. Includes a loader mode (pack #13): 3x3/5x5 dot-grid indeterminate loader (wave/spiral/rain/ripple/scan/bars delay-order patterns, ~1.2-1.5s cycle), determinate progress fill and check/cross resolve tier, progressbar a11y.
 ---
 
 # Dot-Matrix Icons — icons that grow out of a dot grid
@@ -418,3 +418,54 @@ pixelated, and the hover/focus morph by grid index, which is only possible becau
 shapes share one grid. The honesty guard for reuse: present this as "dot-matrix icon
 system, parameters tuned for feature grids", never as a recreation of the reel's exact
 effect.
+
+## Loader mode (pack #13)
+
+Same dot language, different job: a compact **indeterminate-status loader** instead
+of a labelled icon. Small grid (**3×3 / 5×5**, up to 7×7) at **24–96px** (48px
+default, legible ≥24px); each dot's brightness is a function of position and time,
+choreographed by per-dot delay = normalized order × cycle (**~1200–1500ms** [S]).
+Opacity triplet **base ~0.16 / mid 0.32 / peak 1** so the grid always reads as a
+grid. Animate opacity/transform only; pause offscreen and on hidden tab; stop the
+loop when resolved.
+
+Pattern catalogue (delay-order functions): **wave** (diagonal sweep, order =
+(row+col)/max), **spiral** (angle + radius), **rain** (columns, order = row with
+per-column phase), **ripple** (manhattan distance from centre), **scan** (row sweep
+with afterglow), **bars/equalizer** (column heights), **snake** (perimeter path),
+**radar** (angle around centre).
+
+Premium tier: when real progress arrives, switch from indeterminate pattern to a
+**determinate fill in the pattern's own order** (leading dot brightest), then
+resolve to a **check/cross glyph drawn in dots** (45ms/dot stroke). State is never
+colour-alone — pair with text. Accessibility: `role="progressbar"` with
+`aria-label` (and `aria-valuenow` once determinate), or decorative `aria-hidden`
+inside a labelled button. Reduced motion: frozen representative pose with a slow
+opacity breathe; progress/glyph appear instantly, no stagger or shake. Router:
+*known layout loading = `skeleton-reveal` · AI working label = `shimmer-text` ·
+compact unknown wait = dot loader · full-page intro = preloaders.*
+Reference opened: Arc UI dot-matrix-loader (5×5, progress fill order, check/cross
+resolve, a11y; paid source, mechanism only); other values synthesis [S], reel
+internals not claimed.
+
+```html
+<div id="dotLoader" role="progressbar" aria-label="Loading"></div>
+<script>
+const N = 5, CYCLE = 1350, host = document.getElementById('dotLoader');
+host.style.cssText = `display:grid;grid-template-columns:repeat(${N},1fr);gap:4px;width:48px`;
+const dots = [];
+for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+  const d = document.createElement('span');
+  d.style.cssText = 'aspect-ratio:1;border-radius:50%;background:currentColor;opacity:.16';
+  const order = (r + c) / (2 * (N - 1)); // wave; swap order fn per pattern
+  d.animate([{ opacity: .16 }, { opacity: 1, offset: .18 }, { opacity: .32, offset: .4 }, { opacity: .16 }],
+    { duration: CYCLE, delay: order * CYCLE, iterations: Infinity, easing: 'ease-in-out' });
+  host.append(d); dots.push(d);
+}
+</script>
+```
+
+**Pack #13 verdict (2026-12-25):** dot-matrix loaders (research
+`08-dot-matrix-loaders.md`) are a **variant of this skill, not a standalone** —
+same dot-grid language, looping status grammar at small size. Folded in as the
+loader mode above.

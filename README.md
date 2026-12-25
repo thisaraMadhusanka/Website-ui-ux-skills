@@ -1,13 +1,13 @@
 # webdesign-ui-ux-skill
 
-[![npm](https://img.shields.io/npm/v/webdesign-ui-ux-skill)](https://www.npmjs.com/package/webdesign-ui-ux-skill) ![license](https://img.shields.io/badge/license-MIT-blue) ![skills](https://img.shields.io/badge/skills-134-brightgreen)
+[![npm](https://img.shields.io/npm/v/webdesign-ui-ux-skill)](https://www.npmjs.com/package/webdesign-ui-ux-skill) ![license](https://img.shields.io/badge/license-MIT-blue) ![skills](https://img.shields.io/badge/skills-143-brightgreen)
 
-**134 web design, UI and UX skills for AI coding agents** — Claude Code, Cursor and Codex. Every skill is a standalone `SKILL.md` with researched design tokens, a complete working recipe, mobile/touch replacement, accessibility (`prefers-reduced-motion`) behaviour and performance budgets. Install once, then type `/` in your agent and pick a skill.
+**143 web design, UI and UX skills for AI coding agents** — Claude Code, Cursor and Codex. Every skill is a standalone `SKILL.md` with researched design tokens, a complete working recipe, mobile/touch replacement, accessibility (`prefers-reduced-motion`) behaviour and performance budgets. Install once, then type `/` in your agent and pick a skill.
 
 ## Install
 
 ```bash
-# Install all 134 skills into your project (.claude/skills)
+# Install all 143 skills into your project (.claude/skills)
 npx webdesign-ui-ux-skill
 
 # Other agents
@@ -62,7 +62,7 @@ Each skill works **separately** — install all, one category, or a single skill
 
 A popular modern stack these recipes pair well with: Next.js, React, Tailwind CSS, Three.js, React Three Fiber, Drei, Postprocessing, React Spring, Lenis, GSAP, Zustand, Zod, MapLibre and three-mesh-bvh. Recipes themselves are framework-agnostic HTML/CSS/JS unless a skill says otherwise.
 
-## All 134 skills
+## All 143 skills
 
 ### 🎨 Identity — Colour, Font & Design System (3)
 
@@ -181,7 +181,7 @@ A popular modern stack these recipes pair well with: Next.js, React, Tailwind CS
 | `/spotlight-hover` | Build a spotlight-hover scene — an editorial interior (or product-anatomy) photograph carrying 3–6 semantic tags on real pieces; hovering,… |
 | `/stack-shuffle` | Build a stack shuffle — a pinned deck of 4–7 cards where each scroll segment sends the top card out on a sideways arc, swaps its z-index to the… |
 
-### 👆 Micro-interactions (30)
+### 👆 Micro-interactions (39)
 
 | Skill | What it does |
 |---|---|
@@ -215,6 +215,15 @@ A popular modern stack these recipes pair well with: Next.js, React, Tailwind CS
 | `/text-state-swaps` | Build a text state swap — a status line or button label ("Processing…" → "Transaction completed", Save → Saved) replaces its phrase word by word,… |
 | `/theme-switch-reveal` | Build a theme toggle whose new theme ripples out as a clean circle from the toggle's exact centre using the View Transitions API — clip-path… |
 | `/toast` | Build toast notifications ("Changes saved") whose craft detail is asymmetric timing — enter slow and decelerating (350–400ms, readable arrival),… |
+| `/bending-photo-zoom` | Build a bending photo zoom — tap a gallery thumbnail and the same image travels to a lightbox/detail view (shared-element FLIP geometry, object… |
+| `/blurred-page-slide` | Build blurred page slides for app navigation — the next view slides in from the side matching navigation direction (forward from the right, back… |
+| `/rim-glow-button` | Build a rim-glow button — a 1.5-3px conic-gradient border whose angle is animated via a registered @property custom property (3s linear infinite… |
+| `/magnetic-slider` | Build a magnetic slider — a settings slider whose thumb is pulled to meaningful values instead of landing anywhere. Two models with a router - (A)… |
+| `/fast-exit-modal` | Build modals, drawers, popovers and tooltips with asymmetric enter/exit timing — enter brings new information so it is longer and decelerates… |
+| `/traveling-tooltip` | Build one shared tooltip for a toolbar or icon group that stays alive and glides + resizes between triggers instead of closing and reopening —… |
+| `/drag-reorder` | Build a gap-opening drag-to-reorder list — the held row follows the pointer exactly with a 1.03 lift, neighbours slide one slot (transform only,… |
+| `/gravity-dissolve` | Build a delete/dismiss dissolve where a photo or card breaks into its own sampled pixels and falls away with accelerating gravity (900–1600ms,… |
+| `/avatar-system` | Build a complete avatar identity system — photo with initials fallback on a hash-stable colour (same person, same colour everywhere), circle for… |
 
 ### ⏳ Preloaders & Transitions (7)
 

@@ -1,6 +1,6 @@
 ---
 name: text-reveal
-description: "Build a trailing-line text reveal \u2014 a 2\u20134 line greeting or headline where each line rises from behind a clipped mask (yPercent 110\u21920, expo.out) and the second line trails 60\u2013120ms behind the first, overlap ratio 0.1\u20130.2, once on arrival, never scrubbed. Includes a blur-focus mode (pack #12): headline chars sharpen from blur(12\u201320px) to 0 with a 24\u201345ms stagger, plus an SVG gooey focus tier \u2014 mask rise is editorial, blur focus is cinematic/tech. Use for greetings, hero headline+subline and section title+standfirst; image cards unmasking is mask-reveal, a paragraph inking under scroll is 10-scroll-text-reveal, and reduced motion gets the text immediately."
+description: Build a trailing-line text reveal — a 2–4 line greeting or headline where each line rises from behind a clipped mask (yPercent 110→0, expo.out) and the second line trails 60–120ms behind the first, overlap ratio 0.1–0.2, once on arrival, never scrubbed. Includes a blur-focus mode (pack #12): headline chars sharpen from blur(12–20px) to 0 with a 24–45ms stagger, plus an SVG gooey focus tier — mask rise is editorial, blur focus is cinematic/tech. Use for greetings, hero headline+subline and section title+standfirst; image cards unmasking is mask-reveal, a paragraph inking under scroll is 10-scroll-text-reveal, and reduced motion gets the text immediately. Includes an answer-stream mode (pack #13): streaming tokens queue and only new words fade in (180ms, 15ms stagger, caret, aria-busy), plus static word-fade tokens.
 ---
 
 # Text Reveal
@@ -194,3 +194,49 @@ Micro layer, chosen by the `micro-interactions` router for greeting/header block
 The reel's detail — second line trailing — is confirmed as standard premium practice (stagger 0.08–0.1s in every reference). What research added: the overlap-ratio rule that makes the trail read as cascade rather than sequence, descender-clip protection, fonts-ready gating, and the router boundary against mask-reveal and scroll-text-reveal. Charles's exact values are not observable.
 
 **Pack #12 verdict (2026-12-21):** blur-in text (research `08-blur-in-text.md`) is a **variant of this skill, not a standalone** — same headline-entrance slot (once, staggered) as the masked line rise, and `10-scroll-text-reveal` already owns scrubbed blur for paragraphs. New material folded in as the Blur-focus mode above: per-char focus-pull parameters and the SVG gooey tier. Router: mask rise = editorial, blur focus = cinematic/tech.
+
+## Answer-stream mode (pack #13)
+
+For a streaming AI answer (or any text arriving token by token): queue incoming
+tokens and reveal at a steady rate — **only new words animate**, earlier text never
+re-animates, and a half-received last word is held until complete. Each new word
+fades in over **180ms** with a **15ms stagger** within a burst and a ~1px rise [S];
+reveal rate ~60 tokens/s (char mode ~240/s) [S]. An optional caret follows the last
+token (blink 500/500ms, hides when done). Reserve min-height so the block does not
+jump as it grows. Accessibility: sr-only full text or `aria-live="polite"` with
+`aria-busy="true"` until the stream completes; reduced motion shows words without
+fade. Static variant (whole text known, reveal once): word spans, opacity 0→1
+(+ optional blur 8–12px→0, y +4–18px→0), duration **700–900ms**, stagger
+**60–140ms**, ease `cubic-bezier(.16,1,.3,1)`; cap total delay ~0.3s on long text
+by shrinking the stagger. Router: *AI still working = `shimmer-text` · answer
+arriving = answer-stream mode · headline entrance = mask rise / blur-focus.*
+Reference opened: TentUI Stream Text (queue, 180ms/15ms, caret, aria); other
+values synthesis [S], reel internals not claimed.
+
+```html
+<p id="answer" aria-live="polite" aria-busy="true" style="min-height:4.5em"></p>
+<script>
+const el = document.getElementById('answer');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const queue = []; let timer = null;
+function pushTokens(text) { queue.push(...text.split(/(\s+)/).filter(Boolean)); drain(); }
+function drain() {
+  if (timer) return;
+  timer = setInterval(() => {
+    const tok = queue.shift();
+    if (tok === undefined) { clearInterval(timer); timer = null; return; }
+    const s = document.createElement('span');
+    s.textContent = tok;
+    if (!reduced && tok.trim()) s.animate(
+      [{ opacity: 0, transform: 'translateY(1px)' }, { opacity: 1, transform: 'none' }],
+      { duration: 180, easing: 'ease-out' });
+    el.append(s);
+  }, 1000 / 60);
+}
+function finishStream() { el.setAttribute('aria-busy', 'false'); }
+</script>
+```
+
+**Pack #13 verdict (2026-12-25):** staggered fade-in (research
+`06-staggered-fade-in.md`) is a **variant of this skill, not a standalone** — same
+word-unit stagger family. Folded in as the answer-stream mode above.

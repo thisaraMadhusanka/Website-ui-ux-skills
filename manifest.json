@@ -1,492 +1,492 @@
 {
   "name": "webdesign-ui-ux-skill",
-  "version": "1.0.1",
-  "count": 134,
+  "version": "1.1.0",
+  "count": 143,
   "skills": [
     {
       "name": "design-md",
       "category": "identity",
-      "description": "Route a project's visual identity through one DESIGN.md file \u2014 Google Labs' open format (alpha, Apache-2.0) of YAML design tokens plus Markdown prose \u2014 picked from 15 curated archetypes, forked, renamed, normalised to the canonical schema, linted with the official CLI, then paired with effect skills whose colours, type, radius, and timing rebind to its tokens. Use at the start of any website build, or when a page's effects look like unrelated demos, to set the identity layer before choosing effects. Hard limits \u2014 one system per project, never blend two archetypes, never ship a recognisable brand clone, never invent colours or brand motion the source file omitted.",
+      "description": "Route a project's visual identity through one DESIGN.md file — Google Labs' open format (alpha, Apache-2.0) of YAML design tokens plus Markdown prose — picked from 15 curated archetypes, forked, renamed, normalised to the canonical schema, linted with the official CLI, then paired with effect skills whose colours, type, radius, and timing rebind to its tokens. Use at the start of any website build, or when a page's effects look like unrelated demos, to set the identity layer before choosing effects. Hard limits — one system per project, never blend two archetypes, never ship a recognisable brand clone, never invent colours or brand motion the source file omitted.",
       "path": "skills/identity/design-md"
     },
     {
       "name": "color-palette-system",
       "category": "identity",
-      "description": "Choose, build, and apply a colour palette for any surface \u2014 website, social post/thumbnail, branding, packaging, graphics \u2014 for any country or market worldwide. Use when a brand + business needs colours, when a design's colours clash or read as generic, or before feeding palette tokens into design-md. Always establish the target market first: colour meaning is regional (white = purity in the West, mourning in much of Asia; red = luck in China, danger/debt in the West). Hard limits \u2014 max ~3 colours plus neutrals, WCAG AA contrast (4.5:1 normal text, 3:1 large/UI) is mandatory and overrules taste, never encode meaning by colour alone, and present 2\u20133 options (safe / differentiated / bold), never one palette as the only answer.",
+      "description": "Choose, build, and apply a colour palette for any surface — website, social post/thumbnail, branding, packaging, graphics — for any country or market worldwide. Use when a brand + business needs colours, when a design's colours clash or read as generic, or before feeding palette tokens into design-md. Always establish the target market first: colour meaning is regional (white = purity in the West, mourning in much of Asia; red = luck in China, danger/debt in the West). Hard limits — max ~3 colours plus neutrals, WCAG AA contrast (4.5:1 normal text, 3:1 large/UI) is mandatory and overrules taste, never encode meaning by colour alone, and present 2–3 options (safe / differentiated / bold), never one palette as the only answer.",
       "path": "skills/identity/color-palette-system"
     },
     {
       "name": "font-pairing-system",
       "category": "identity",
-      "description": "Choose and pair fonts WORLDWIDE \u2014 any language, script and market, any medium (web, social posts/thumbnails, branding, graphics, print) \u2014 from brand + business + medium + language/script + market, returning safe / differentiated / bold options with display, body and mono faces, exact weights and sizes. Built on classification, contrast-plus-kinship pairing theory, modular type scales, UI typography rules and per-script pairing (Latin, Arabic, Devanagari, Tamil, Bengali, Sinhala, CJK, Cyrillic, Greek, Thai, Hebrew and beyond). Hard limits \u2014 max 2 families plus a mono accent with a distinct job, body text 16px floor on web, display/script faces never for body copy, never two near-identical neutrals, never letterspace Arabic or other connected/complex scripts (incl. Sinhala), never faux-italic Arabic/CJK.",
+      "description": "Choose and pair fonts WORLDWIDE — any language, script and market, any medium (web, social posts/thumbnails, branding, graphics, print) — from brand + business + medium + language/script + market, returning safe / differentiated / bold options with display, body and mono faces, exact weights and sizes. Built on classification, contrast-plus-kinship pairing theory, modular type scales, UI typography rules and per-script pairing (Latin, Arabic, Devanagari, Tamil, Bengali, Sinhala, CJK, Cyrillic, Greek, Thai, Hebrew and beyond). Hard limits — max 2 families plus a mono accent with a distinct job, body text 16px floor on web, display/script faces never for body copy, never two near-identical neutrals, never letterspace Arabic or other connected/complex scripts (incl. Sinhala), never faux-italic Arabic/CJK.",
       "path": "skills/identity/font-pairing-system"
     },
     {
       "name": "vibe-app-security-audit",
       "category": "security-playbooks",
-      "description": "Audit and fix a vibe-coded / AI-generated web app against the 14 flaw classes AI builders commonly ship (exposed admin routes, IDOR, frontend API keys, client-side prices, negative quantities, faked payment confirmation, coupon reuse, role escalation at signup, OTP brute force, AI prompt injection, stored XSS, malicious uploads, secrets in Git, SQL injection). Defensive audit of your OWN app only \u2014 safe self-checks (two-account tests, bundle/git greps, staging) plus server-side fix patterns. Hard limits \u2014 never test third-party apps, never use exploit payloads, leaked secrets are rotated first before any cleanup.",
+      "description": "Audit and fix a vibe-coded / AI-generated web app against the 14 flaw classes AI builders commonly ship (exposed admin routes, IDOR, frontend API keys, client-side prices, negative quantities, faked payment confirmation, coupon reuse, role escalation at signup, OTP brute force, AI prompt injection, stored XSS, malicious uploads, secrets in Git, SQL injection). Defensive audit of your OWN app only — safe self-checks (two-account tests, bundle/git greps, staging) plus server-side fix patterns. Hard limits — never test third-party apps, never use exploit payloads, leaked secrets are rotated first before any cleanup.",
       "path": "skills/security-playbooks/vibe-app-security-audit"
     },
     {
       "name": "3d-product-site-playbook",
       "category": "security-playbooks",
-      "description": "The router and workflow for 3D product/brand sites \u2014 one continuous scroll story with a travelling product, built section-by-section against reference frames. Identity first (design-md + colour + font), data file first, one clock for smooth scroll + ScrollTrigger + renderer, sleeping sections, preloader deadlines, adaptive DPR and device tiers. Routes each page need to its skill \u2014 fixed-webgl-dom-sync, photo-configurator, radial-product-table, scroll-menu-book, gallery-corridor-walk, cursor-mist-reveal, velocity-jelly-ribbon, exploded-view-scroll, seat-picker-3d, plus existing image-sequence, cover-flow/carousel, endless-panels, flythrough, orbit, particle and micro-interaction skills. Use for any product launch, configurator, collection or brand-story page where motion is the argument \u2014 not as a pile of effects.",
+      "description": "The router and workflow for 3D product/brand sites — one continuous scroll story with a travelling product, built section-by-section against reference frames. Identity first (design-md + colour + font), data file first, one clock for smooth scroll + ScrollTrigger + renderer, sleeping sections, preloader deadlines, adaptive DPR and device tiers. Routes each page need to its skill — fixed-webgl-dom-sync, photo-configurator, radial-product-table, scroll-menu-book, gallery-corridor-walk, cursor-mist-reveal, velocity-jelly-ribbon, exploded-view-scroll, seat-picker-3d, plus existing image-sequence, cover-flow/carousel, endless-panels, flythrough, orbit, particle and micro-interaction skills. Use for any product launch, configurator, collection or brand-story page where motion is the argument — not as a pile of effects.",
       "path": "skills/security-playbooks/3d-product-site-playbook"
     },
     {
       "name": "agentic-build",
       "category": "security-playbooks",
-      "description": "Build an agentic build intro \u2014 a crew of coloured agent cursors builds the page live like a shared design file, framing boxes with live dimensions, typing headlines, pulling guides, then exits and leaves the finished page. Use as a first-impression intro for AI products, website builders, design tools, studios and portfolios. Shipped crew range is 3-14 cursors (the reel's ~20 is a showcase ceiling); hero/first-screen scope by default, once per session, always skippable, no build at all under reduced motion; never stack with live-design-file.",
+      "description": "Build an agentic build intro — a crew of coloured agent cursors builds the page live like a shared design file, framing boxes with live dimensions, typing headlines, pulling guides, then exits and leaves the finished page. Use as a first-impression intro for AI products, website builders, design tools, studios and portfolios. Shipped crew range is 3-14 cursors (the reel's ~20 is a showcase ceiling); hero/first-screen scope by default, once per session, always skippable, no build at all under reduced motion; never stack with live-design-file.",
       "path": "skills/security-playbooks/agentic-build"
     },
     {
       "name": "live-free-data-web-app",
       "category": "security-playbooks",
-      "description": "Live free-data web app playbook \u2014 probe free no-key sources, label live vs snapshot, verify the live site.",
+      "description": "Live free-data web app playbook — probe free no-key sources, label live vs snapshot, verify the live site.",
       "path": "skills/security-playbooks/live-free-data-web-app"
     },
     {
       "name": "liquid-metal",
       "category": "hero-webgl",
-      "description": "Build liquid metal \u2014 a chrome/mercury surface or blob that flows and merges like molten metal, rendered as a WebGL shader (raymarched SDF metaballs or a domain-warped fbm height field) over a banded 5-stop chrome ramp. Use for ONE hero focal point per view: a hero background with a scrim, a split-hero blob, a chrome logo or one giant metal word. A CSS chrome-gradient fallback is mandatory, reduced motion freezes it to one still frame, and the SVG filter route is for small logo hovers only \u2014 never hero scale.",
+      "description": "Build liquid metal — a chrome/mercury surface or blob that flows and merges like molten metal, rendered as a WebGL shader (raymarched SDF metaballs or a domain-warped fbm height field) over a banded 5-stop chrome ramp. Use for ONE hero focal point per view: a hero background with a scrim, a split-hero blob, a chrome logo or one giant metal word. A CSS chrome-gradient fallback is mandatory, reduced motion freezes it to one still frame, and the SVG filter route is for small logo hovers only — never hero scale.",
       "path": "skills/hero-webgl/liquid-metal"
     },
     {
       "name": "crt-effect",
       "category": "hero-webgl",
-      "description": "Build a CRT effect \u2014 scanlines, phosphor glow, a slow rolling band and a safe, slow flicker layered over a framed retro screen (terminal, game or music player, Y2K/retro hero). Use for retro, gaming, Y2K and music pages, as one framed screen inside the page \u2014 never as a whole-site skin and never over body copy. Hard safety limit: flicker is a ~4s stepped cycle with brief dips, never more than 3 flashes per second, and all motion is removed under prefers-reduced-motion.",
+      "description": "Build a CRT effect — scanlines, phosphor glow, a slow rolling band and a safe, slow flicker layered over a framed retro screen (terminal, game or music player, Y2K/retro hero). Use for retro, gaming, Y2K and music pages, as one framed screen inside the page — never as a whole-site skin and never over body copy. Hard safety limit: flicker is a ~4s stepped cycle with brief dips, never more than 3 flashes per second, and all motion is removed under prefers-reduced-motion.",
       "path": "skills/hero-webgl/crt-effect"
     },
     {
       "name": "ambient-shader-background",
       "category": "hero-webgl",
-      "description": "Build a calm living shader backdrop behind hero content \u2014 caustics light nets, aurora curtains, a low flame bed, god-ray beams from a source above frame, marbled double-domain-warp flow (coffee/ink), or bokeh droplet discs (rim-bright out-of-focus light discs, shader or DOM radial-gradient route, may parallax in the foreground below text) \u2014 six families on one fullscreen fragment shader with a shared chassis: DPR caps, grain, scrim and a frozen-frame fallback. Slow autonomous motion, contrast verified at the brightest frame, paused off-screen, one per page. Cursor stirring dye is fluid-sim; a chrome focal object is liquid-metal; a border beam is organic-shimmer; a frosted panel is frosted-glass-glow.",
+      "description": "Build a calm living shader backdrop behind hero content — caustics light nets, aurora curtains, a low flame bed, god-ray beams from a source above frame, marbled double-domain-warp flow (coffee/ink), or bokeh droplet discs (rim-bright out-of-focus light discs, shader or DOM radial-gradient route, may parallax in the foreground below text) — six families on one fullscreen fragment shader with a shared chassis: DPR caps, grain, scrim and a frozen-frame fallback. Slow autonomous motion, contrast verified at the brightest frame, paused off-screen, one per page. Cursor stirring dye is fluid-sim; a chrome focal object is liquid-metal; a border beam is organic-shimmer; a frosted panel is frosted-glass-glow.",
       "path": "skills/hero-webgl/ambient-shader-background"
     },
     {
       "name": "audio-reactive",
       "category": "hero-webgl",
-      "description": "Drive a hero visual live from sound \u2014 WebAudio AnalyserNode taps a file, microphone or synth, log-frequency bands (bass/mid/treble) with attack-release envelopes and beat detection feed shader uniforms, DOM bars or CSS variables so type, particles or a shader breathe with the music. Gesture-started only, never autoplay, labelled mic permission with visual-only fallback, beat pulse capped for photosensitivity. One driven visual system per page; sound is an input driver, not decoration to stack.",
+      "description": "Drive a hero visual live from sound — WebAudio AnalyserNode taps a file, microphone or synth, log-frequency bands (bass/mid/treble) with attack-release envelopes and beat detection feed shader uniforms, DOM bars or CSS variables so type, particles or a shader breathe with the music. Gesture-started only, never autoplay, labelled mic permission with visual-only fallback, beat pulse capped for photosensitivity. One driven visual system per page; sound is an input driver, not decoration to stack.",
       "path": "skills/hero-webgl/audio-reactive"
     },
     {
       "name": "blueprint-line-draw",
       "category": "hero-webgl",
-      "description": "Build a technical drawing that drafts itself on scroll \u2014 construction guides first, then pen outlines, thin detail, dimension lines and mono annotations last, on a blueprint or graphite sheet with caption furniture. Every stroke is an open path with pathLength 1, delay stepped about 48ms, durations 0.35/0.6/1s by stroke class, total draw about 1.6s, hidden state gated on JS plus motion allowed so no-JS and reduced-motion visitors get the finished drawing. Picture sketches itself decoratively is svg-line-draw; a form tick is checkbox-check.",
+      "description": "Build a technical drawing that drafts itself on scroll — construction guides first, then pen outlines, thin detail, dimension lines and mono annotations last, on a blueprint or graphite sheet with caption furniture. Every stroke is an open path with pathLength 1, delay stepped about 48ms, durations 0.35/0.6/1s by stroke class, total draw about 1.6s, hidden state gated on JS plus motion allowed so no-JS and reduced-motion visitors get the finished drawing. Picture sketches itself decoratively is svg-line-draw; a form tick is checkbox-check.",
       "path": "skills/hero-webgl/blueprint-line-draw"
     },
     {
       "name": "canvas-textures-3d",
       "category": "hero-webgl",
-      "description": "Build a Three.js gallery whose surfaces are programs, not image files \u2014 each plane carries a seeded procedural CanvasTexture poster (type, gradient, pattern drawn in Canvas2D after fonts.ready), sRGB colour space and max anisotropy so oblique planes stay crisp, one live label canvas redrawn throttled with a single reused texture (needsUpdate = full re-upload, so budget it), VRAM counted, atlas + UV offsets past ~12 planes, dark editorial layout with pointer parallax, halved canvas resolution on phone, live canvas frozen at a composed frame under reduced motion. Zero image downloads.",
+      "description": "Build a Three.js gallery whose surfaces are programs, not image files — each plane carries a seeded procedural CanvasTexture poster (type, gradient, pattern drawn in Canvas2D after fonts.ready), sRGB colour space and max anisotropy so oblique planes stay crisp, one live label canvas redrawn throttled with a single reused texture (needsUpdate = full re-upload, so budget it), VRAM counted, atlas + UV offsets past ~12 planes, dark editorial layout with pointer parallax, halved canvas resolution on phone, live canvas frozen at a composed frame under reduced motion. Zero image downloads.",
       "path": "skills/hero-webgl/canvas-textures-3d"
     },
     {
       "name": "cloth-flag",
       "category": "hero-webgl",
-      "description": "Build a cloth flag or banner \u2014 a verlet particle mesh with distance constraints, a pinned edge, layered wind and gravity, textured with brand artwork and shaded per-quad so folds read as fabric. Use for ONE hero flag, banner or product-fabric moment. Hard limits \u2014 grid \u2264 32\u00d720 (640 particles), no self-collision (never promise draping over objects), text on the cloth is artwork only with meaning repeated in DOM, and reduced motion gets a static draped or flat frame with no wind loop.",
+      "description": "Build a cloth flag or banner — a verlet particle mesh with distance constraints, a pinned edge, layered wind and gravity, textured with brand artwork and shaded per-quad so folds read as fabric. Use for ONE hero flag, banner or product-fabric moment. Hard limits — grid ≤ 32×20 (640 particles), no self-collision (never promise draping over objects), text on the cloth is artwork only with meaning repeated in DOM, and reduced motion gets a static draped or flat frame with no wind loop.",
       "path": "skills/hero-webgl/cloth-flag"
     },
     {
       "name": "curl-noise",
       "category": "hero-webgl",
-      "description": "Build a curl-noise particle-ribbon hero \u2014 tens of thousands of GPU particles advected through a divergence-free curl-noise field (velocity = rotated gradient of a simplex potential) so pink/white streams braid and swirl without clumping or vanishing, trail feedback buffer turning points into ribbons, scroll velocity dragging the field and streams, pointer stirring a local vortex. GPGPU ping-pong state texture (65k desktop / 16k phone), pre-rolled so ribbons are braided on first paint, editorial serif + mono micro-labels over a fixed canvas, static pre-rolled frame under reduced motion. One heavy hero per page; decorative only, never information.",
+      "description": "Build a curl-noise particle-ribbon hero — tens of thousands of GPU particles advected through a divergence-free curl-noise field (velocity = rotated gradient of a simplex potential) so pink/white streams braid and swirl without clumping or vanishing, trail feedback buffer turning points into ribbons, scroll velocity dragging the field and streams, pointer stirring a local vortex. GPGPU ping-pong state texture (65k desktop / 16k phone), pre-rolled so ribbons are braided on first paint, editorial serif + mono micro-labels over a fixed canvas, static pre-rolled frame under reduced motion. One heavy hero per page; decorative only, never information.",
       "path": "skills/hero-webgl/curl-noise"
     },
     {
       "name": "cursor-lens-refraction",
       "category": "hero-webgl",
-      "description": "Build a cursor lens refraction hero \u2014 a large thin white-outlined circle follows the pointer over a hero photograph and optically bends the same image inside it (convex warp, chromatic fringing peaking at the rim, faint disc), native cursor visible. One WebGL fragment quad, cover UV, smoothed pointer + damped presence. For single-subject heroes needing tactile glass/clarity proof of life (pharma, optics, beauty, drinks). Hero only; never stack with another pointer-chaser; touch off/press-drag; static under reduced motion.",
+      "description": "Build a cursor lens refraction hero — a large thin white-outlined circle follows the pointer over a hero photograph and optically bends the same image inside it (convex warp, chromatic fringing peaking at the rim, faint disc), native cursor visible. One WebGL fragment quad, cover UV, smoothed pointer + damped presence. For single-subject heroes needing tactile glass/clarity proof of life (pharma, optics, beauty, drinks). Hero only; never stack with another pointer-chaser; touch off/press-drag; static under reduced motion.",
       "path": "skills/hero-webgl/cursor-lens-refraction"
     },
     {
       "name": "cursor-mist-reveal",
       "category": "hero-webgl",
-      "description": "Build a hold-to-spray mist intro/footer \u2014 GPU/canvas particles emitted at a nozzle or cursor with noise advection, growing and fading, a fill-ring progress indicator, mist blooming to cover the screen then fading to reveal the site, an idle-timer fallback so nobody is trapped, a cursor mist trail in the footer, and a magnetic orb that sprays on click. MUST include a visible skip control, a hard timeout, and prefers-reduced-motion instant reveal; never gate content behind holding, spraying, or any press-and-hold interaction.",
+      "description": "Build a hold-to-spray mist intro/footer — GPU/canvas particles emitted at a nozzle or cursor with noise advection, growing and fading, a fill-ring progress indicator, mist blooming to cover the screen then fading to reveal the site, an idle-timer fallback so nobody is trapped, a cursor mist trail in the footer, and a magnetic orb that sprays on click. MUST include a visible skip control, a hard timeout, and prefers-reduced-motion instant reveal; never gate content behind holding, spraying, or any press-and-hold interaction.",
       "path": "skills/hero-webgl/cursor-mist-reveal"
     },
     {
       "name": "data-viz-motion",
       "category": "hero-webgl",
-      "description": "Build a data-viz motion hero or section \u2014 Sankey flow bands that trace on hover and morph between datasets, a force graph that settles under physics, or chart states that transition with object constancy keyed by datum identity. Motion explains, never decorates \u2014 no overshoot on values, fixed scales during morphs, data table or described summary always shipped, reduced motion renders the final state with zero duration. One number changing is number-pop-in; scroll choreography composes with pinning but this skill owns the chart states.",
+      "description": "Build a data-viz motion hero or section — Sankey flow bands that trace on hover and morph between datasets, a force graph that settles under physics, or chart states that transition with object constancy keyed by datum identity. Motion explains, never decorates — no overshoot on values, fixed scales during morphs, data table or described summary always shipped, reduced motion renders the final state with zero duration. One number changing is number-pop-in; scroll choreography composes with pinning but this skill owns the chart states.",
       "path": "skills/hero-webgl/data-viz-motion"
     },
     {
       "name": "displacement-hover",
       "category": "hero-webgl",
-      "description": "Build a displacement hover \u2014 an SVG feTurbulence/feDisplacementMap filter warps a photo's surface while its title/card is hovered or focused, tweening scale 0\u219230\u201380\u21920 over ~0.7s power2 with reverse on leave (or pulse-and-settle while hovered); image oversized 1.1\u20131.2\u00d7 in a clipped frame, filter region expanded, one animating filter at a time. Supporting repeatable treatment, no WebGL; warped text is never the content; reduced motion = clean photo, instant state.",
+      "description": "Build a displacement hover — an SVG feTurbulence/feDisplacementMap filter warps a photo's surface while its title/card is hovered or focused, tweening scale 0→30–80→0 over ~0.7s power2 with reverse on leave (or pulse-and-settle while hovered); image oversized 1.1–1.2× in a clipped frame, filter region expanded, one animating filter at a time. Supporting repeatable treatment, no WebGL; warped text is never the content; reduced motion = clean photo, instant state.",
       "path": "skills/hero-webgl/displacement-hover"
     },
     {
       "name": "fixed-webgl-dom-sync",
       "category": "hero-webgl",
-      "description": "Build a product site on one fixed WebGL canvas that never unmounts \u2014 every 3D product item is registered against a DOM placeholder and follows its measured rect each frame (centre to world position, height to scale, pose as a pure function of progress), off-screen items skipped via IntersectionObserver, with seamless section/page hand-off (same pose function both sides, route fired early, siblings falling away), layering photos < DOM text < canvas with photos in side lanes, one-clock architecture (single ticker drives smooth scroll, ScrollTrigger and renderer), shader pre-compile and texture uploads spread behind a preloader, and phone tiering (DPR, texture size, refraction resolution). Use for travelling-product stories \u2014 one hero object that moves through sections, a carousel item that becomes the product-page hero with no jump or reload. Limits - one canvas, one clock, no per-section canvases, no second rAF, flat DOM fallback complete without WebGL.",
+      "description": "Build a product site on one fixed WebGL canvas that never unmounts — every 3D product item is registered against a DOM placeholder and follows its measured rect each frame (centre to world position, height to scale, pose as a pure function of progress), off-screen items skipped via IntersectionObserver, with seamless section/page hand-off (same pose function both sides, route fired early, siblings falling away), layering photos < DOM text < canvas with photos in side lanes, one-clock architecture (single ticker drives smooth scroll, ScrollTrigger and renderer), shader pre-compile and texture uploads spread behind a preloader, and phone tiering (DPR, texture size, refraction resolution). Use for travelling-product stories — one hero object that moves through sections, a carousel item that becomes the product-page hero with no jump or reload. Limits - one canvas, one clock, no per-section canvases, no second rAF, flat DOM fallback complete without WebGL.",
       "path": "skills/hero-webgl/fixed-webgl-dom-sync"
     },
     {
       "name": "fluid-sim",
       "category": "hero-webgl",
-      "description": "Build a fluid simulation hero \u2014 a real-time GPU fluid solver (stable fluids) runs over the hero media and the cursor stirs it, injecting velocity and dye so the image underneath bends and ripples like water or ink. Use for ONE premium hero moment (travel, hospitality, creative brands) on desktop-class hardware with a full fallback ladder. Heavy WebGL \u2014 never over forms, pricing or reading content, never a second heavy effect on the same page, and never create the WebGL context at all under prefers-reduced-motion. Cursor trail mode (pack #8) runs the same solver as a transparent dye-only overlay above the page with faster dissipation. Ink-sky night preset (pack #10) tunes the hero mode for a night-sky substrate: longer-lived ink, slower celestial drift, idle autonomous splats and a star-luminance dye mask.",
+      "description": "Build a fluid simulation hero — a real-time GPU fluid solver (stable fluids) runs over the hero media and the cursor stirs it, injecting velocity and dye so the image underneath bends and ripples like water or ink. Use for ONE premium hero moment (travel, hospitality, creative brands) on desktop-class hardware with a full fallback ladder. Heavy WebGL — never over forms, pricing or reading content, never a second heavy effect on the same page, and never create the WebGL context at all under prefers-reduced-motion. Cursor trail mode (pack #8) runs the same solver as a transparent dye-only overlay above the page with faster dissipation. Ink-sky night preset (pack #10) tunes the hero mode for a night-sky substrate: longer-lived ink, slower celestial drift, idle autonomous splats and a star-luminance dye mask.",
       "path": "skills/hero-webgl/fluid-sim"
     },
     {
       "name": "frosted-glass-glow",
       "category": "hero-webgl",
-      "description": "Build a frosted glass glow grid \u2014 frosted-glass tiles (translucent fill + backdrop blur) over a dark or colourful ground, lit by one lamp that tracks the cursor behind the glass: each tile paints a radial gradient from coordinates recomputed per tile, so the light stays continuous across the grid and flares tile borders as it passes. Use for feature/bento grids, pricing tiers and tile walls of 4\u201312 tiles. Never more than ~12 frosted tiles per viewport (backdrop-blur cost), tiles must be fully legible with the glow off, and no hover lift under reduced motion.",
+      "description": "Build a frosted glass glow grid — frosted-glass tiles (translucent fill + backdrop blur) over a dark or colourful ground, lit by one lamp that tracks the cursor behind the glass: each tile paints a radial gradient from coordinates recomputed per tile, so the light stays continuous across the grid and flares tile borders as it passes. Use for feature/bento grids, pricing tiers and tile walls of 4–12 tiles. Never more than ~12 frosted tiles per viewport (backdrop-blur cost), tiles must be fully legible with the glow off, and no hover lift under reduced motion.",
       "path": "skills/hero-webgl/frosted-glass-glow"
     },
     {
       "name": "gpu-grass",
       "category": "hero-webgl",
-      "description": "Build an interactive GPU grass hero \u2014 tens to hundreds of thousands of instanced tapered blades bent in the vertex shader by a downwind noise field, dented radially where the cursor combs through (push + flatten + colour shift) and springing back with a wobble when it leaves. Use as a single-screen hero surface, tiered budgets 25k phone to 350k desktop-high, stateless smoothed-pointer dent by default, poster fallback without WebGL2. This is the page's one heavy effect \u2014 never combine with another WebGL hero, never put reading copy or form fields over the dent zone, never quote a blade count without its tier, and under reduced motion freeze the wind and disable the dent.",
+      "description": "Build an interactive GPU grass hero — tens to hundreds of thousands of instanced tapered blades bent in the vertex shader by a downwind noise field, dented radially where the cursor combs through (push + flatten + colour shift) and springing back with a wobble when it leaves. Use as a single-screen hero surface, tiered budgets 25k phone to 350k desktop-high, stateless smoothed-pointer dent by default, poster fallback without WebGL2. This is the page's one heavy effect — never combine with another WebGL hero, never put reading copy or form fields over the dent zone, never quote a blade count without its tier, and under reduced motion freeze the wind and disable the dent.",
       "path": "skills/hero-webgl/gpu-grass"
     },
     {
       "name": "grain-dissolve-reveal",
       "category": "hero-webgl",
-      "description": "Build a grain dissolve reveal \u2014 a portrait atomises into fine film grain, holds, then reforms from its own dust by reversing the same threshold field. One scalar (progress) is compared against a per-cell hash threshold in a WebGL fragment shader (cell 3 device px, feather \u00b10.13, progress overshoots both ends, same seed for the reform). Use for ONE editorial hero/feature portrait (magazine, fashion, music, film) triggered by scroll-into-view or tap. Never pointer-scrubbed, never auto-looping, never more than one per page; static clean portrait under reduced motion or without WebGL.",
+      "description": "Build a grain dissolve reveal — a portrait atomises into fine film grain, holds, then reforms from its own dust by reversing the same threshold field. One scalar (progress) is compared against a per-cell hash threshold in a WebGL fragment shader (cell 3 device px, feather ±0.13, progress overshoots both ends, same seed for the reform). Use for ONE editorial hero/feature portrait (magazine, fashion, music, film) triggered by scroll-into-view or tap. Never pointer-scrubbed, never auto-looping, never more than one per page; static clean portrait under reduced motion or without WebGL.",
       "path": "skills/hero-webgl/grain-dissolve-reveal"
     },
     {
       "name": "halftone-shader",
       "category": "hero-webgl",
-      "description": "Build a halftone shader hero \u2014 a photo or video redrawn live as a grid of variable-size dots by one WebGL fragment shader, with the pointer scrubbing the field (size scrub / focus lens / push). Use for ONE editorial hero or footer moment on print-adjacent, music or \"finance with something to prove\" brands. Cell pitch 8\u201314px (never below 4px \u2014 moir\u00e9), luminance sampled at the cell centre only, pointer smoothed, DPR capped at 1.5\u20131.75, text always in DOM above the canvas, and a static dot-pattern fallback for reduced motion, weak devices and no WebGL. Point-cloud relief variant (pack #10): the portrait becomes ~41k luminance-depth points that turn toward the pointer (yaw \u00b10.18\u20130.30 rad) \u2014 flat print field is the base mode, turning face is the variant.",
+      "description": "Build a halftone shader hero — a photo or video redrawn live as a grid of variable-size dots by one WebGL fragment shader, with the pointer scrubbing the field (size scrub / focus lens / push). Use for ONE editorial hero or footer moment on print-adjacent, music or \"finance with something to prove\" brands. Cell pitch 8–14px (never below 4px — moiré), luminance sampled at the cell centre only, pointer smoothed, DPR capped at 1.5–1.75, text always in DOM above the canvas, and a static dot-pattern fallback for reduced motion, weak devices and no WebGL. Point-cloud relief variant (pack #10): the portrait becomes ~41k luminance-depth points that turn toward the pointer (yaw ±0.18–0.30 rad) — flat print field is the base mode, turning face is the variant.",
       "path": "skills/hero-webgl/halftone-shader"
     },
     {
       "name": "hand-behind-glass",
       "category": "hero-webgl",
-      "description": "Build a hand behind the glass \u2014 a hand on the other side of the page's surface that travels with scroll and presses against the pane: defocused by the frost, sharpening and brightening at the contact patch as pressure rises. Default to the 2D family (blurred silhouette + mask-revealed sharp copy, scroll-scrubbed); the 3D/WebGL refractive-glass family is a hero-only variant with documented costs (~8.4MB entry, accessibility failures in its reference build). The hand carries zero information, never intercepts input, and ships static or absent under reduced motion.",
+      "description": "Build a hand behind the glass — a hand on the other side of the page's surface that travels with scroll and presses against the pane: defocused by the frost, sharpening and brightening at the contact patch as pressure rises. Default to the 2D family (blurred silhouette + mask-revealed sharp copy, scroll-scrubbed); the 3D/WebGL refractive-glass family is a hero-only variant with documented costs (~8.4MB entry, accessibility failures in its reference build). The hand carries zero information, never intercepts input, and ships static or absent under reduced motion.",
       "path": "skills/hero-webgl/hand-behind-glass"
     },
     {
       "name": "hero-hover-crack-reveal",
       "category": "hero-webgl",
-      "description": "Build a hero hover crack reveal \u2014 a full-bleed hero of two pixel-aligned images where hovering splits the top image open along a jagged seam (or melts it open with a fluid mask) to expose the image hidden underneath. Use for portfolio, product-teaser, before/after and editorial heroes built on curiosity. One reveal per page; the under-image is a delight layer, never essential content; any strobe/flash layer stays OFF by default (photosensitivity), and reduced motion gets the final state instantly.",
+      "description": "Build a hero hover crack reveal — a full-bleed hero of two pixel-aligned images where hovering splits the top image open along a jagged seam (or melts it open with a fluid mask) to expose the image hidden underneath. Use for portfolio, product-teaser, before/after and editorial heroes built on curiosity. One reveal per page; the under-image is a delight layer, never essential content; any strobe/flash layer stays OFF by default (photosensitivity), and reduced motion gets the final state instantly.",
       "path": "skills/hero-webgl/hero-hover-crack-reveal"
     },
     {
       "name": "holo-shader",
       "category": "hero-webgl",
-      "description": "Put an iridescent hologram shader material on a 3D model \u2014 custom Three.js ShaderMaterial with no UV dependence, Fresnel rim pow(1-N\u00b7V, 2.5-3.5) glowing at the silhouette, travelling colour waves in object space mapped through a cosine palette so hue rides the surface, optional screen-space scanlines and rim-only flicker for the projection register, dark editorial hero, procedural mesh (lathe figure / torus knot / icosahedron) so no external model is needed. One hero model per page; decorative only, never the sole carrier of product detail. Dark ground required for the additive read; flicker off entirely under reduced motion.",
+      "description": "Put an iridescent hologram shader material on a 3D model — custom Three.js ShaderMaterial with no UV dependence, Fresnel rim pow(1-N·V, 2.5-3.5) glowing at the silhouette, travelling colour waves in object space mapped through a cosine palette so hue rides the surface, optional screen-space scanlines and rim-only flicker for the projection register, dark editorial hero, procedural mesh (lathe figure / torus knot / icosahedron) so no external model is needed. One hero model per page; decorative only, never the sole carrier of product detail. Dark ground required for the additive read; flicker off entirely under reduced motion.",
       "path": "skills/hero-webgl/holo-shader"
     },
     {
       "name": "hourglass-particles",
       "category": "hero-webgl",
-      "description": "Build an hourglass hero \u2014 thousands of grains pour through a neck, pile with a real angle of repose, ignite ember-bright in the stream and cool in the pile, and the glass flips (click, tap, or auto when empty) to pour again. Cellular-automaton grains with neck flow-rate gating and knight-move relaxation for a 30\u201335\u00b0 pile. Hard limits \u2014 one heavy hero, smooth heat ramp only (never strobing ignite), any timer meaning lives in DOM text, static filled glass under reduced motion.",
+      "description": "Build an hourglass hero — thousands of grains pour through a neck, pile with a real angle of repose, ignite ember-bright in the stream and cool in the pile, and the glass flips (click, tap, or auto when empty) to pour again. Cellular-automaton grains with neck flow-rate gating and knight-move relaxation for a 30–35° pile. Hard limits — one heavy hero, smooth heat ramp only (never strobing ignite), any timer meaning lives in DOM text, static filled glass under reduced motion.",
       "path": "skills/hero-webgl/hourglass-particles"
     },
     {
       "name": "liquid-ink-reveal",
       "category": "hero-webgl",
-      "description": "Build a liquid ink reveal hero \u2014 a giant black word on warm paper; the cursor spills ink across it, a colourful picture drifts like smoke inside the ink, letters the ink crosses invert to white and lift with a cut-paper shadow, then the ink dissolves leaving a pale residue. Use for a studio/agency identity hero where the name IS the hero. One hero effect only; despite the source template's name there are NO halftone dots in this effect; never use the inside picture for essential content, and ship a static composition under reduced motion.",
+      "description": "Build a liquid ink reveal hero — a giant black word on warm paper; the cursor spills ink across it, a colourful picture drifts like smoke inside the ink, letters the ink crosses invert to white and lift with a cut-paper shadow, then the ink dissolves leaving a pale residue. Use for a studio/agency identity hero where the name IS the hero. One hero effect only; despite the source template's name there are NO halftone dots in this effect; never use the inside picture for essential content, and ship a static composition under reduced motion.",
       "path": "skills/hero-webgl/liquid-ink-reveal"
     },
     {
       "name": "mask-reveal",
       "category": "hero-webgl",
-      "description": "Build a mask reveal \u2014 image cards that unmask on scroll (clip-path opening from one edge) while the photo inside settles from scale 1.3 to 1 in the same timeline, producing the premium \"developed into its frame\" entrance. Use for portfolio/project grids, editorial galleries and case-study lists, one large hero image (scrubbed variant), triggered once at top 85% with expo.out over 1.4s. Never scrub a whole grid, never re-trigger on scroll-up, and never hide content behind the clip under reduced motion or no-JS.",
+      "description": "Build a mask reveal — image cards that unmask on scroll (clip-path opening from one edge) while the photo inside settles from scale 1.3 to 1 in the same timeline, producing the premium \"developed into its frame\" entrance. Use for portfolio/project grids, editorial galleries and case-study lists, one large hero image (scrubbed variant), triggered once at top 85% with expo.out over 1.4s. Never scrub a whole grid, never re-trigger on scroll-up, and never hide content behind the clip under reduced motion or no-JS.",
       "path": "skills/hero-webgl/mask-reveal"
     },
     {
       "name": "metaball-lava",
       "category": "hero-webgl",
-      "description": "Build a metaball lava hero \u2014 a few large SDF blobs with polynomial smooth-min blending neck, merge and split like lava in a fullscreen fragment shader, with pointer repulsion and an optional rim glow. Use for ONE ambient hero or section backdrop. Hard limits \u2014 3\u20138 blobs, no volume conservation or obstacles (it is not a fluid solver), never reading text over moving lava without a scrim, and reduced motion gets one static composed frame with no loop.",
+      "description": "Build a metaball lava hero — a few large SDF blobs with polynomial smooth-min blending neck, merge and split like lava in a fullscreen fragment shader, with pointer repulsion and an optional rim glow. Use for ONE ambient hero or section backdrop. Hard limits — 3–8 blobs, no volume conservation or obstacles (it is not a fluid solver), never reading text over moving lava without a scrim, and reduced motion gets one static composed frame with no loop.",
       "path": "skills/hero-webgl/metaball-lava"
     },
     {
       "name": "motion-blur-trail",
       "category": "hero-webgl",
-      "description": "Build a motion blur trail hero \u2014 a WebGL feedback shader smears video/image along the cursor path by sampling a ping-pong history buffer at uv minus a Gaussian cursor-velocity field, compositing mix(warpedHistory, fresh, 0.08\u20130.2); velocity-driven strength, heal to a clean rest frame within ~1s. The library's temporal cursor hero; counts as the one heavy WebGL hero per page; reduced motion / no WebGL = clean media, loop never mounts.",
+      "description": "Build a motion blur trail hero — a WebGL feedback shader smears video/image along the cursor path by sampling a ping-pong history buffer at uv minus a Gaussian cursor-velocity field, compositing mix(warpedHistory, fresh, 0.08–0.2); velocity-driven strength, heal to a clean rest frame within ~1s. The library's temporal cursor hero; counts as the one heavy WebGL hero per page; reduced motion / no WebGL = clean media, loop never mounts.",
       "path": "skills/hero-webgl/motion-blur-trail"
     },
     {
       "name": "moving-sky-404",
       "category": "hero-webgl",
-      "description": "Build a moving-sky 404 page \u2014 the error page as a living landscape painting: a full-viewport illustrated sky, CSS clouds drifting on three depth planes, the 404 numerals as part of the scene, and one quiet way home. Use for the 404/error page of a brand, portfolio, studio or content site that wants being lost to feel calm. Pure CSS, zero JS required; never delay or block the home link, and freeze to the composed still painting under reduced motion.",
+      "description": "Build a moving-sky 404 page — the error page as a living landscape painting: a full-viewport illustrated sky, CSS clouds drifting on three depth planes, the 404 numerals as part of the scene, and one quiet way home. Use for the 404/error page of a brand, portfolio, studio or content site that wants being lost to feel calm. Pure CSS, zero JS required; never delay or block the home link, and freeze to the composed still painting under reduced motion.",
       "path": "skills/hero-webgl/moving-sky-404"
     },
     {
       "name": "orbit-debris",
       "category": "hero-webgl",
-      "description": "Build an orbit-debris hero \u2014 solid instanced rocks circle a central subject (statue, product, monument) with real front/back depth occlusion, and part around the cursor, healing behind it. Kepler-ish speed (inner debris faster), elliptical tilted ring, spring-home repulsion. Hard limits \u2014 subject must be a mesh or alpha-tested cutout in the same 3D scene (a flat photo cannot occlude), 120\u2013420 solid instances (thousands becomes dust, a different effect), one heavy hero per page, canvas never blocks CTA taps.",
+      "description": "Build an orbit-debris hero — solid instanced rocks circle a central subject (statue, product, monument) with real front/back depth occlusion, and part around the cursor, healing behind it. Kepler-ish speed (inner debris faster), elliptical tilted ring, spring-home repulsion. Hard limits — subject must be a mesh or alpha-tested cutout in the same 3D scene (a flat photo cannot occlude), 120–420 solid instances (thousands becomes dust, a different effect), one heavy hero per page, canvas never blocks CTA taps.",
       "path": "skills/hero-webgl/orbit-debris"
     },
     {
       "name": "orbit-statement",
       "category": "hero-webgl",
-      "description": "Build an orbit statement \u2014 a pinned, scroll-scrubbed section where a centred statement sits inside a thin circle that draws itself, 3\u20135 mono labels travel around the circumference, and the statement phrase matching the active label brightens while the rest dims, before the circle breaks into arcs. Use for a \"how we work\" section whose 3\u20135 stages form a cycle or a whole. One per page, counts as THE pin (max 2 pins/page); no pin below 768px; nothing set up under reduced motion.",
+      "description": "Build an orbit statement — a pinned, scroll-scrubbed section where a centred statement sits inside a thin circle that draws itself, 3–5 mono labels travel around the circumference, and the statement phrase matching the active label brightens while the rest dims, before the circle breaks into arcs. Use for a \"how we work\" section whose 3–5 stages form a cycle or a whole. One per page, counts as THE pin (max 2 pins/page); no pin below 768px; nothing set up under reduced motion.",
       "path": "skills/hero-webgl/orbit-statement"
     },
     {
       "name": "particle-wave",
       "category": "hero-webgl",
-      "description": "Build a particle-wave hero \u2014 a flat sea/field of ~21k desktop / ~7.7k phone points on a plane, displaced entirely in the vertex shader by 2-octave simplex noise so crests glow bright over dim troughs (height-keyed colour and size, soft round sprites, additive, distance fade to a horizon), shot from a low oblique camera. Scroll streams the noise coordinate so hills travel toward the viewer while vertices stay static; the pointer raises a local gaussian swell. Positions uploaded once, only uTime/uStream/uPointer per frame, DPR caps 1.75/1.5, pause off-screen, one static displaced frame under reduced motion. One heavy hero per page; decorative, never information.",
+      "description": "Build a particle-wave hero — a flat sea/field of ~21k desktop / ~7.7k phone points on a plane, displaced entirely in the vertex shader by 2-octave simplex noise so crests glow bright over dim troughs (height-keyed colour and size, soft round sprites, additive, distance fade to a horizon), shot from a low oblique camera. Scroll streams the noise coordinate so hills travel toward the viewer while vertices stay static; the pointer raises a local gaussian swell. Positions uploaded once, only uTime/uStream/uPointer per frame, DPR caps 1.75/1.5, pause off-screen, one static displaced frame under reduced motion. One heavy hero per page; decorative, never information.",
       "path": "skills/hero-webgl/particle-wave"
     },
     {
       "name": "pixelate-on-move",
       "category": "hero-webgl",
-      "description": "Build pixelate-on-move \u2014 an image that sits as coarse colour blocks and sharpens as the pointer moves over or hovers it, re-pixelating on leave. Use as a hover reward on blog cards, portfolio grids and product tiles, or as a single designed hero treatment. One scalar (pixel size) driven by hover progress and optionally pointer velocity; never leave needed content pixelated, never pixelate text, and always ship the sharp image for touch and reduced motion.",
+      "description": "Build pixelate-on-move — an image that sits as coarse colour blocks and sharpens as the pointer moves over or hovers it, re-pixelating on leave. Use as a hover reward on blog cards, portfolio grids and product tiles, or as a single designed hero treatment. One scalar (pixel size) driven by hover progress and optionally pointer velocity; never leave needed content pixelated, never pixelate text, and always ship the sharp image for touch and reduced motion.",
       "path": "skills/hero-webgl/pixelate-on-move"
     },
     {
       "name": "prism-bolt",
       "category": "hero-webgl",
-      "description": "Build a prism-bolt hero \u2014 a black-glass extruded emblem (lightning bolt, logo, letterform) floating over flowing WebGL waves, refracting that live backdrop through bevel normals with dispersion so edges split into violet and amber fringes. Custom-shader route recommended (backdrop rendered to a target, screen UV bent by view normal, backdrop sampled 3\u00d7 per channel, Fresnel rim, dual speculars, two-hue split art-directed); MeshPhysicalMaterial transmission route documented. Dark scene required or it stops reading as black glass. One heavy hero, never with liquid-metal in the same viewport.",
+      "description": "Build a prism-bolt hero — a black-glass extruded emblem (lightning bolt, logo, letterform) floating over flowing WebGL waves, refracting that live backdrop through bevel normals with dispersion so edges split into violet and amber fringes. Custom-shader route recommended (backdrop rendered to a target, screen UV bent by view normal, backdrop sampled 3× per channel, Fresnel rim, dual speculars, two-hue split art-directed); MeshPhysicalMaterial transmission route documented. Dark scene required or it stops reading as black glass. One heavy hero, never with liquid-metal in the same viewport.",
       "path": "skills/hero-webgl/prism-bolt"
     },
     {
       "name": "raymarched-fractals",
       "category": "hero-webgl",
-      "description": "Build an impossible-object hero by raymarching a mathematical solid in one fragment shader \u2014 Mandelbulb (power-8 distance estimator, orbit camera, breathing power) or gyroid lattice (triply-periodic sheet, tunnel flight or sphere-clipped) with orbit-trap colour, fresnel rim and fog instead of shadow marches. Render-scale and step tiers are mandatory (0.6 desktop, 0.45 phone, 64/48 steps); static composed frame under reduced motion. One heavy effect per page, hero-scoped, headline in DOM.",
+      "description": "Build an impossible-object hero by raymarching a mathematical solid in one fragment shader — Mandelbulb (power-8 distance estimator, orbit camera, breathing power) or gyroid lattice (triply-periodic sheet, tunnel flight or sphere-clipped) with orbit-trap colour, fresnel rim and fog instead of shadow marches. Render-scale and step tiers are mandatory (0.6 desktop, 0.45 phone, 64/48 steps); static composed frame under reduced motion. One heavy effect per page, hero-scoped, headline in DOM.",
       "path": "skills/hero-webgl/raymarched-fractals"
     },
     {
       "name": "reaction-diffusion",
       "category": "hero-webgl",
-      "description": "Build a Gray-Scott reaction-diffusion living site background \u2014 two virtual chemicals in ping-pong GPU textures grow glossy coral, mitosis spots, worms or labyrinth Turing patterns by themselves on a fixed full-viewport canvas, lit wet/glossy from the v-field gradient over a deep-teal void, pointer seeding new growth where touched, scroll chapters lerping feed/kill rates so the structure morphs between regimes without a cut. Preset feed/kill pairs only (free sliders mostly go extinct), seeded and pre-rolled so it never opens empty, editorial serif + mono micro-labels, static pre-grown frame under reduced motion. One heavy effect per page; pattern is decorative, never information.",
+      "description": "Build a Gray-Scott reaction-diffusion living site background — two virtual chemicals in ping-pong GPU textures grow glossy coral, mitosis spots, worms or labyrinth Turing patterns by themselves on a fixed full-viewport canvas, lit wet/glossy from the v-field gradient over a deep-teal void, pointer seeding new growth where touched, scroll chapters lerping feed/kill rates so the structure morphs between regimes without a cut. Preset feed/kill pairs only (free sliders mostly go extinct), seeded and pre-rolled so it never opens empty, editorial serif + mono micro-labels, static pre-grown frame under reduced motion. One heavy effect per page; pattern is decorative, never information.",
       "path": "skills/hero-webgl/reaction-diffusion"
     },
     {
       "name": "ripple-distortion",
       "category": "hero-webgl",
-      "description": "Build a ripple distortion hero \u2014 drops on an image spawn expanding rings that push the pixels radially outward, then decay back to stillness, rendered in WebGL over a real image. Use for ONE still product or photography hero (perfume, drinks, skincare, portfolios) where a tactile, liquid touch is the delight. Click-first triggering by deliberate design \u2014 continuous mouse-move rippling behind text is a documented readability failure. Perturbance 0.02\u20130.035, drop strength 0.1\u20130.15, static image fallback always underneath, and the shader never mounts under reduced motion or without WebGL. Black lake mode (pack #10): no photograph \u2014 a procedural near-black surface shaded by moon-glint specular only, throttled pointer-move drops, ambient idle drops.",
+      "description": "Build a ripple distortion hero — drops on an image spawn expanding rings that push the pixels radially outward, then decay back to stillness, rendered in WebGL over a real image. Use for ONE still product or photography hero (perfume, drinks, skincare, portfolios) where a tactile, liquid touch is the delight. Click-first triggering by deliberate design — continuous mouse-move rippling behind text is a documented readability failure. Perturbance 0.02–0.035, drop strength 0.1–0.15, static image fallback always underneath, and the shader never mounts under reduced motion or without WebGL. Black lake mode (pack #10): no photograph — a procedural near-black surface shaded by moon-glint specular only, throttled pointer-move drops, ambient idle drops.",
       "path": "skills/hero-webgl/ripple-distortion"
     },
     {
       "name": "skeletal-animation",
       "category": "hero-webgl",
-      "description": "Build a rigged-character hero \u2014 a skinned glTF/GLB robot or mascot idling/hovering in a Three.js stage that blends into a wave on hover, tap or keyboard focus via AnimationMixer clip crossfades (never a cut), then blends back to idle. Use for mascots, robot/AI products, game and toy brands where the character itself is the greeting. Hard limits \u2014 needs a real rigged model with named Idle/Hover and Wave clips (no model, no effect; placeholder URL must be replaced), one character per hero, model \u22642\u20134MB compressed [S], decorative greeting only, never the sole carrier of information, and hover must always have tap + focus equivalents.",
+      "description": "Build a rigged-character hero — a skinned glTF/GLB robot or mascot idling/hovering in a Three.js stage that blends into a wave on hover, tap or keyboard focus via AnimationMixer clip crossfades (never a cut), then blends back to idle. Use for mascots, robot/AI products, game and toy brands where the character itself is the greeting. Hard limits — needs a real rigged model with named Idle/Hover and Wave clips (no model, no effect; placeholder URL must be replaced), one character per hero, model ≤2–4MB compressed [S], decorative greeting only, never the sole carrier of information, and hover must always have tap + focus equivalents.",
       "path": "skills/hero-webgl/skeletal-animation"
     },
     {
       "name": "solar-swell",
       "category": "hero-webgl",
-      "description": "Build a solar-swell hero \u2014 a living amber particle planet whose surface swells and ripples in the vertex shader (uniform sphere sampling, low-frequency noise displacement plus travelling latitude bands, colour keyed to displacement height so crests glow pale gold over ember troughs), wrapped in a sparse corona shell and 2\u20134 faint tilted orbit rings on near-black. Positions uploaded once, only uTime per frame; additive soft sprites, per-particle alpha dimmed as count rises so the core never clips to white. One heavy hero per page; the planet is the subject, decorative, never information.",
+      "description": "Build a solar-swell hero — a living amber particle planet whose surface swells and ripples in the vertex shader (uniform sphere sampling, low-frequency noise displacement plus travelling latitude bands, colour keyed to displacement height so crests glow pale gold over ember troughs), wrapped in a sparse corona shell and 2–4 faint tilted orbit rings on near-black. Positions uploaded once, only uTime per frame; additive soft sprites, per-particle alpha dimmed as count rises so the core never clips to white. One heavy hero per page; the planet is the subject, decorative, never information.",
       "path": "skills/hero-webgl/solar-swell"
     },
     {
       "name": "voxel-assembly",
       "category": "hero-webgl",
-      "description": "Build a voxel assembly hero \u2014 hundreds to two thousand solid cubes fly in from a spherical scatter and click into a logo, word or object in one InstancedMesh draw call, targets canvas-sampled from text or emitted by a procedural plan, spin decaying to axis-aligned as they land with an easeOutBack settle. Scroll scrub, timeline or tap drives one progress value; DOM text twin always present, assembled static frame under reduced motion. Glowing points morphing site-wide is scroll-driven-3d; product parts separating is exploded-view-scroll.",
+      "description": "Build a voxel assembly hero — hundreds to two thousand solid cubes fly in from a spherical scatter and click into a logo, word or object in one InstancedMesh draw call, targets canvas-sampled from text or emitted by a procedural plan, spin decaying to axis-aligned as they land with an easeOutBack settle. Scroll scrub, timeline or tap drives one progress value; DOM text twin always present, assembled static frame under reduced motion. Glowing points morphing site-wide is scroll-driven-3d; product parts separating is exploded-view-scroll.",
       "path": "skills/hero-webgl/voxel-assembly"
     },
     {
       "name": "wind-seed-scatter",
       "category": "hero-webgl",
-      "description": "Build a dandelion-clock hero where a click or brush gust releases attached seeds in a wind-direction stagger and they drift off as parachutes \u2014 velocity relaxing toward a gust envelope plus turbulence and a slow sink, then the head regrows so it can be blown again. Use as a repeatable toy hero, 120 seeds small/button scale, 180\u2013240 hero clock, Canvas 2D by default (WebGL only inside a true 3D scene). Never a simultaneous particle explosion, never dots/sparkles instead of achene+beak+pappus anatomy, never autoplay a full scatter on load, never gate content or CTA behind it, and under reduced motion seeds fade in place with no flight.",
+      "description": "Build a dandelion-clock hero where a click or brush gust releases attached seeds in a wind-direction stagger and they drift off as parachutes — velocity relaxing toward a gust envelope plus turbulence and a slow sink, then the head regrows so it can be blown again. Use as a repeatable toy hero, 120 seeds small/button scale, 180–240 hero clock, Canvas 2D by default (WebGL only inside a true 3D scene). Never a simultaneous particle explosion, never dots/sparkles instead of achene+beak+pappus anatomy, never autoplay a full scatter on load, never gate content or CTA behind it, and under reduced motion seeds fade in place with no flight.",
       "path": "skills/hero-webgl/wind-seed-scatter"
     },
     {
       "name": "spotlight-mask-reveal",
       "category": "hero-webgl",
-      "description": "Build a spotlight / torch two-layer mask reveal \u2014 two perfectly registered layers (dim to vivid, sketch to final, grey to colour, portrait to gold duotone) where a soft feathered radial CSS mask centred on the eased pointer reveals the second layer inside a disc of light, radius 80px panel / 180-260px image / clamp(190px,27vw,400px) hero, solid core 0-35% feathering through 0.72/0.36/0.10 alpha stops, exponential follow tau ~210ms, bloom in 450ms out 300ms. Cheap CSS, no WebGL, native cursor stays visible. One torch per viewport; headings and CTA never only readable inside the disc; reduced motion gets a static composed disc plus a reveal-all toggle.",
+      "description": "Build a spotlight / torch two-layer mask reveal — two perfectly registered layers (dim to vivid, sketch to final, grey to colour, portrait to gold duotone) where a soft feathered radial CSS mask centred on the eased pointer reveals the second layer inside a disc of light, radius 80px panel / 180-260px image / clamp(190px,27vw,400px) hero, solid core 0-35% feathering through 0.72/0.36/0.10 alpha stops, exponential follow tau ~210ms, bloom in 450ms out 300ms. Cheap CSS, no WebGL, native cursor stays visible. One torch per viewport; headings and CTA never only readable inside the disc; reduced motion gets a static composed disc plus a reveal-all toggle.",
       "path": "skills/hero-webgl/spotlight-mask-reveal"
     },
     {
       "name": "velocity-jelly-ribbon",
       "category": "hero-webgl",
-      "description": "Add a scroll-velocity physicality layer to product and showcase pages \u2014 a horizontal card reel whose cards wobble and tilt by lag ((target \u2212 x) \u00d7 factor), marquee / offers bands whose speed follows scroll velocity with lean capped at about 16\u00b0, general velocity lean/skew for marquees, and a jelly ribbon (SVG point chain with sine sway, text on a path, pointer pulling points apart) that only runs while on screen. Layers on top of 18-horizontal-scroll, which owns the pinned track; this skill owns velocity response and the ribbon. Reduced motion removes lean, wobble and sway entirely.",
+      "description": "Add a scroll-velocity physicality layer to product and showcase pages — a horizontal card reel whose cards wobble and tilt by lag ((target − x) × factor), marquee / offers bands whose speed follows scroll velocity with lean capped at about 16°, general velocity lean/skew for marquees, and a jelly ribbon (SVG point chain with sine sway, text on a path, pointer pulling points apart) that only runs while on screen. Layers on top of 18-horizontal-scroll, which owns the pinned track; this skill owns velocity response and the ribbon. Reduced motion removes lean, wobble and sway entirely.",
       "path": "skills/hero-webgl/velocity-jelly-ribbon"
     },
     {
       "name": "stacking-cards",
       "category": "scroll",
-      "description": "Build stacking cards \u2014 a deck of large cards that stick as you scroll, each new card sliding over the last while the covered card scales down and dims, scrubbed 1:1 to scroll position. Use for 3\u20136 sequential items (services, features, process steps, case studies) on desktop. Below ~768px it must collapse to a plain column, sticky-breaking overflow ancestors are forbidden, and reduced motion drops the scale/dim tween. Also covers full-bleed chapter sections sliding over each other (section mode, 100svh, no peek strips).",
+      "description": "Build stacking cards — a deck of large cards that stick as you scroll, each new card sliding over the last while the covered card scales down and dims, scrubbed 1:1 to scroll position. Use for 3–6 sequential items (services, features, process steps, case studies) on desktop. Below ~768px it must collapse to a plain column, sticky-breaking overflow ancestors are forbidden, and reduced motion drops the scale/dim tween. Also covers full-bleed chapter sections sliding over each other (section mode, 100svh, no peek strips).",
       "path": "skills/scroll/stacking-cards"
     },
     {
       "name": "scrolltelling",
       "category": "scroll",
-      "description": "Build scrolltelling (scrollytelling) \u2014 a sticky full-viewport graphic stage beside a scrolling text column, where each text step swaps the graphic to exactly one matching state as it crosses the centre of the viewport. Use for product tours, data stories and long explainers where the author owns the reading order. Step-triggered, never scrubbed; the stage must release at the section end; a stacked static fallback is mandatory for mobile, reduced motion and no-JS.",
+      "description": "Build scrolltelling (scrollytelling) — a sticky full-viewport graphic stage beside a scrolling text column, where each text step swaps the graphic to exactly one matching state as it crosses the centre of the viewport. Use for product tours, data stories and long explainers where the author owns the reading order. Step-triggered, never scrubbed; the stage must release at the section end; a stacked static fallback is mandatory for mobile, reduced motion and no-JS.",
       "path": "skills/scroll/scrolltelling"
     },
     {
       "name": "image-sequence-scroll",
       "category": "scroll",
-      "description": "Build an image sequence on scroll \u2014 a pinned canvas that scrubs through a numbered frame sequence (flipbook) as the user scrolls, for product rotation, opening, exploded-view and assembly reveals. Use for ONE hero product moment per page. WebP frames (never JPG), linear playhead with scrub 0.5, priority loading with a nearest-loaded-frame fallback instead of a progress bar, a separate portrait set on mobile, and a collapsed single-poster mode for reduced motion.",
+      "description": "Build an image sequence on scroll — a pinned canvas that scrubs through a numbered frame sequence (flipbook) as the user scrolls, for product rotation, opening, exploded-view and assembly reveals. Use for ONE hero product moment per page. WebP frames (never JPG), linear playhead with scrub 0.5, priority loading with a nearest-loaded-frame fallback instead of a progress bar, a separate portrait set on mobile, and a collapsed single-poster mode for reduced motion.",
       "path": "skills/scroll/image-sequence-scroll"
     },
     {
       "name": "pinning",
       "category": "scroll",
-      "description": "Build a pinned scroll section with GSAP ScrollTrigger \u2014 a 100vh stage stays fixed while scroll progress drives a scrubbed timeline of steps inside it, then releases. Use for ONE narrative sequence per page (feature showcase, product tour, horizontal gallery stage, scrolltelling chapter); two pinned sections per page is the hard production budget, one is the norm. Pin distance is viewport-relative (+=200% to +=300%), never a bare pixel value; no pinning below ~768px and none at all for reduced-motion users, who get the complete static page. Includes the labelled stage-timeline variant (pack #12): 3\u20136 stages with dwell/transition segments, a progress rail, stage labels and a stepped counter all synced to one progress value.",
+      "description": "Build a pinned scroll section with GSAP ScrollTrigger — a 100vh stage stays fixed while scroll progress drives a scrubbed timeline of steps inside it, then releases. Use for ONE narrative sequence per page (feature showcase, product tour, horizontal gallery stage, scrolltelling chapter); two pinned sections per page is the hard production budget, one is the norm. Pin distance is viewport-relative (+=200% to +=300%), never a bare pixel value; no pinning below ~768px and none at all for reduced-motion users, who get the complete static page. Includes the labelled stage-timeline variant (pack #12): 3–6 stages with dwell/transition segments, a progress rail, stage labels and a stepped counter all synced to one progress value.",
       "path": "skills/scroll/pinning"
     },
     {
       "name": "horizontal-scroll",
       "category": "scroll",
-      "description": "Build a horizontal scroll section \u2014 a pinned viewport where vertical scrolling drives a track of panels sideways, with a progress bar or count as the orientation device. Use for galleries, timelines, journeys and film-strip portfolios where the sideways axis itself means something. Hard limits \u2014 distance is always computed (scrollWidth \u2212 innerWidth), never hard-coded; one section per page; below 768px or under reduced motion it becomes a native swipe rail or stacked panels \u2014 the pin never runs on touch. Award-tier options covered \u2014 panel snap, per-panel parallax, background colour morph.",
+      "description": "Build a horizontal scroll section — a pinned viewport where vertical scrolling drives a track of panels sideways, with a progress bar or count as the orientation device. Use for galleries, timelines, journeys and film-strip portfolios where the sideways axis itself means something. Hard limits — distance is always computed (scrollWidth − innerWidth), never hard-coded; one section per page; below 768px or under reduced motion it becomes a native swipe rail or stacked panels — the pin never runs on touch. Award-tier options covered — panel snap, per-panel parallax, background colour morph.",
       "path": "skills/scroll/horizontal-scroll"
     },
     {
       "name": "3d-page-flythrough",
       "category": "scroll",
-      "description": "Build a 3D page flythrough \u2014 one continuous scroll-driven camera move through a modelled scene to a composed destination (sky \u2192 cabin \u2192 seat), with authored look-at glances and chapter captions. Use when the journey IS the product story (airline seat, hotel, car interior, property). The page's one heavy effect and one long pin; reduced motion gets chaptered stills with NO continuous travel, and a skip control is mandatory.",
+      "description": "Build a 3D page flythrough — one continuous scroll-driven camera move through a modelled scene to a composed destination (sky → cabin → seat), with authored look-at glances and chapter captions. Use when the journey IS the product story (airline seat, hotel, car interior, property). The page's one heavy effect and one long pin; reduced motion gets chaptered stills with NO continuous travel, and a skip control is mandatory.",
       "path": "skills/scroll/3d-page-flythrough"
     },
     {
       "name": "clock-scroll",
       "category": "scroll",
-      "description": "Build a clock-scroll product day-arc \u2014 a pinned clock dial where the product itself is the hand, orbiting the rim upright as scroll advances, hour markers igniting as it passes, a stepped HH:MM readout ticking, chapter copy swapping per hour and the daypart palette morphing dawn to dusk from one progress number. Consumes the page's main pin (max 2 per page, never beside another pin); mobile defaults to stacked hour chapters with static mini dials; reduced motion gets the same stacked chapters, no pin, no scrub.",
+      "description": "Build a clock-scroll product day-arc — a pinned clock dial where the product itself is the hand, orbiting the rim upright as scroll advances, hour markers igniting as it passes, a stepped HH:MM readout ticking, chapter copy swapping per hour and the daypart palette morphing dawn to dusk from one progress number. Consumes the page's main pin (max 2 per page, never beside another pin); mobile defaults to stacked hour chapters with static mini dials; reduced motion gets the same stacked chapters, no pin, no scrub.",
       "path": "skills/scroll/clock-scroll"
     },
     {
       "name": "endless-panels",
       "category": "scroll",
-      "description": "Build endless panels \u2014 a WebGL fly-through space where a fixed pool of image panels recycles modulo a loop length inside fog, so scrolling, dragging or swiping travels forward forever and panels appear to build themselves as they approach. Use as an immersive portfolio, showreel or campaign space, never for content users must scan or complete. Fixed pool means fixed cost; idle auto-drift is off under reduced motion, and the loop pauses offscreen and on tab blur. Tunnel mode (pack #8) arranges the pool as a ring/walls around a hollow core with funnel facing and optional spiral twist.",
+      "description": "Build endless panels — a WebGL fly-through space where a fixed pool of image panels recycles modulo a loop length inside fog, so scrolling, dragging or swiping travels forward forever and panels appear to build themselves as they approach. Use as an immersive portfolio, showreel or campaign space, never for content users must scan or complete. Fixed pool means fixed cost; idle auto-drift is off under reduced motion, and the loop pauses offscreen and on tab blur. Tunnel mode (pack #8) arranges the pool as a ring/walls around a hollow core with funnel facing and optional spiral twist.",
       "path": "skills/scroll/endless-panels"
     },
     {
       "name": "exploded-view-scroll",
       "category": "scroll",
-      "description": "Build a scroll-driven exploded view \u2014 a product comes apart into labelled parts as the visitor scrolls, holds while each part is read, then reassembles on reverse scroll. Builds on 08-image-sequence-scroll's frame film (about 300 frames desktop / 150 phone) or on layered DOM/WebGL parts moved by separation vectors; label choreography with leader lines and fade windows tied to separation progress; on narrow screens an authored camera pan along the loose parts (focus keyframes, S-curve blend, width cap) instead of cropping; chapter beats for assembled / separating / exploded / reassembling. Reverse scroll reassembles exactly. Reduced motion shows the exploded state statically with all labels.",
+      "description": "Build a scroll-driven exploded view — a product comes apart into labelled parts as the visitor scrolls, holds while each part is read, then reassembles on reverse scroll. Builds on 08-image-sequence-scroll's frame film (about 300 frames desktop / 150 phone) or on layered DOM/WebGL parts moved by separation vectors; label choreography with leader lines and fade windows tied to separation progress; on narrow screens an authored camera pan along the loose parts (focus keyframes, S-curve blend, width cap) instead of cropping; chapter beats for assembled / separating / exploded / reassembling. Reverse scroll reassembles exactly. Reduced motion shows the exploded state statically with all labels.",
       "path": "skills/scroll/exploded-view-scroll"
     },
     {
       "name": "gallery-corridor-walk",
       "category": "scroll",
-      "description": "Build a scroll-driven walk through a 3D corridor or gallery \u2014 scrolling walks the visitor along a centre-line path (heading function integrated in small steps into a position table), walls/photos/plinth items placed by (s, side) with bend stretch factor and facing inward, items turning toward the visitor capped ~60 degrees, precomputed gaze from a bell weight ~3m ahead times importance, Gaussian-blurred into turn/nod/side lists, critically-damped spring on walked distance with speed cap, eye height 1.62m, lean into bends, cursor look-around, room plates with click-to-scroll by distance, half-resolution floor reflection. Leaning-doors variant noted. Distinct from 3d-page-flythrough (authored camera route) and endless-panels (recycling pool).",
+      "description": "Build a scroll-driven walk through a 3D corridor or gallery — scrolling walks the visitor along a centre-line path (heading function integrated in small steps into a position table), walls/photos/plinth items placed by (s, side) with bend stretch factor and facing inward, items turning toward the visitor capped ~60 degrees, precomputed gaze from a bell weight ~3m ahead times importance, Gaussian-blurred into turn/nod/side lists, critically-damped spring on walked distance with speed cap, eye height 1.62m, lean into bends, cursor look-around, room plates with click-to-scroll by distance, half-resolution floor reflection. Leaning-doors variant noted. Distinct from 3d-page-flythrough (authored camera route) and endless-panels (recycling pool).",
       "path": "skills/scroll/gallery-corridor-walk"
     },
     {
       "name": "layered-image-reveal",
       "category": "scroll",
-      "description": "Build a layered image reveal \u2014 a pinned, scroll-scrubbed hero where scrolling opens up inside one image: duplicate subject-masked layers scale up at staggered rates with blur resolving, small images fly past the camera, and the headline splits around the opening. Use for a hero-to-content transition or chapter opener on narrative, portfolio and campaign pages. Heavy pinned effect \u2014 one per page, pin distance capped, never under reduced motion.",
+      "description": "Build a layered image reveal — a pinned, scroll-scrubbed hero where scrolling opens up inside one image: duplicate subject-masked layers scale up at staggered rates with blur resolving, small images fly past the camera, and the headline splits around the opening. Use for a hero-to-content transition or chapter opener on narrative, portfolio and campaign pages. Heavy pinned effect — one per page, pin distance capped, never under reduced motion.",
       "path": "skills/scroll/layered-image-reveal"
     },
     {
       "name": "light-stream-scroll",
       "category": "scroll",
-      "description": "Build a light-stream scroll identity system \u2014 one luminous SVG path threads the whole document, a glowing head rides it as you scroll, the trail behind is lit, a faint ghost route promises the way ahead, and chapter nodes ignite as the head passes. Anchor-generated path so it survives responsive reflow; one progress number drives head, trail, nodes and chapter colour. This is the page's identity layer (the 2D counterpart of scroll-driven-3d) \u2014 never combine with a second site-wide system or progress rail, never pin, fully lit static circuit under reduced motion.",
+      "description": "Build a light-stream scroll identity system — one luminous SVG path threads the whole document, a glowing head rides it as you scroll, the trail behind is lit, a faint ghost route promises the way ahead, and chapter nodes ignite as the head passes. Anchor-generated path so it survives responsive reflow; one progress number drives head, trail, nodes and chapter colour. This is the page's identity layer (the 2D counterpart of scroll-driven-3d) — never combine with a second site-wide system or progress rail, never pin, fully lit static circuit under reduced motion.",
       "path": "skills/scroll/light-stream-scroll"
     },
     {
       "name": "parallax-layers",
       "category": "scroll",
-      "description": "Build a parallax-layers section \u2014 background, mid and foreground cards in one editorial section each travelling Y at a different rate on one linear scroll scrub, declared per element with data-speed (max 3 tiers, adjacent ratio \u22643:1 [S], total differential travel \u2264120px desktop / \u226460px phone [S]). Every layer is offset by amp \u00d7 (0.5 \u2212 progress) so the designed composition is exactly aligned at progress 0.5 (section centre) and shears apart only entering/leaving; gap compensation (oversized background, reserved section padding, inner-image scale 1.15) stops edges opening. GSAP ScrollTrigger or vanilla rAF, transform only, amplitudes halved on mobile, fully off under reduced motion. For a giant outlined word behind a subject use letter-parallax instead \u2014 one parallax system per section.",
+      "description": "Build a parallax-layers section — background, mid and foreground cards in one editorial section each travelling Y at a different rate on one linear scroll scrub, declared per element with data-speed (max 3 tiers, adjacent ratio ≤3:1 [S], total differential travel ≤120px desktop / ≤60px phone [S]). Every layer is offset by amp × (0.5 − progress) so the designed composition is exactly aligned at progress 0.5 (section centre) and shears apart only entering/leaving; gap compensation (oversized background, reserved section padding, inner-image scale 1.15) stops edges opening. GSAP ScrollTrigger or vanilla rAF, transform only, amplitudes halved on mobile, fully off under reduced motion. For a giant outlined word behind a subject use letter-parallax instead — one parallax system per section.",
       "path": "skills/scroll/parallax-layers"
     },
     {
       "name": "scroll-driven-3d",
       "category": "scroll",
-      "description": "Build a scroll-driven 3D particle system \u2014 one fixed WebGL canvas behind the whole page whose tens of thousands of particles re-form per section (morph between formations \u2014 orb, DNA, spiral galaxy, blooming flower) and/or stream along a 3D path as the user scrolls. Use as a site-wide identity system on dark, premium, SaaS/agency pages, with tiered particle counts by device capability. Never bake in unverified reel particle counts, never let first paint wait for the engine, and ship a complete flat design if WebGL or the engine never starts.",
+      "description": "Build a scroll-driven 3D particle system — one fixed WebGL canvas behind the whole page whose tens of thousands of particles re-form per section (morph between formations — orb, DNA, spiral galaxy, blooming flower) and/or stream along a 3D path as the user scrolls. Use as a site-wide identity system on dark, premium, SaaS/agency pages, with tiered particle counts by device capability. Never bake in unverified reel particle counts, never let first paint wait for the engine, and ship a complete flat design if WebGL or the engine never starts.",
       "path": "skills/scroll/scroll-driven-3d"
     },
     {
       "name": "scroll-globe",
       "category": "scroll",
-      "description": "Build a scroll-globe section \u2014 a real-geography Earth in Three.js with a custom day/night terminator shader (day map blended to warm city lights by sun direction), fresnel atmosphere rim, lat/lon markers with pulse rings and great-circle arcs, inside one pinned section where scroll flies the globe chapter to chapter. Each chapter is a quaternion orientation (north-up, facing that lat/lon) plus a camera zoom; scroll progress slerps between chapter quaternions so there are no euler gimbal flips, and DOM copy swaps per chapter. Ships with procedural equirectangular canvas textures (stylised landmass blobs + night-light dots) so the recipe runs with zero external texture files; swap in licence-checked NASA Visible Earth maps via marked URL constants for real geography. Router - real places, routes, global reach goes here; abstract particle planet mood goes to solar-swell; site-wide morphing particle formations go to scroll-driven-3d.",
+      "description": "Build a scroll-globe section — a real-geography Earth in Three.js with a custom day/night terminator shader (day map blended to warm city lights by sun direction), fresnel atmosphere rim, lat/lon markers with pulse rings and great-circle arcs, inside one pinned section where scroll flies the globe chapter to chapter. Each chapter is a quaternion orientation (north-up, facing that lat/lon) plus a camera zoom; scroll progress slerps between chapter quaternions so there are no euler gimbal flips, and DOM copy swaps per chapter. Ships with procedural equirectangular canvas textures (stylised landmass blobs + night-light dots) so the recipe runs with zero external texture files; swap in licence-checked NASA Visible Earth maps via marked URL constants for real geography. Router - real places, routes, global reach goes here; abstract particle planet mood goes to solar-swell; site-wide morphing particle formations go to scroll-driven-3d.",
       "path": "skills/scroll/scroll-globe"
     },
     {
       "name": "scroll-menu-book",
       "category": "scroll",
-      "description": "Build a scroll-driven 3D book whose leaves turn as the user scrolls \u2014 restaurant menu, product catalogue, lookbook, event programme, portfolio or annual report. Each leaf has front/back faces, section height viewport*(1+pages*0.8), smoothed progress lerp 0.09, per-leaf eased turn with sin(pi*t) lift, bend and darkening, flat leaves rendered with NO transform/depth for pixel-sharp text, only the top leaf of each pile drawn, whole-pixel recentring closed vs open spread, chapter chips that smooth-scroll to spreads, hover peek, and a phone pin-end pull-up. CSS 3D transforms only, no WebGL. Never gate prices/content behind finishing the scroll, never blur resting text with a permanent transform.",
+      "description": "Build a scroll-driven 3D book whose leaves turn as the user scrolls — restaurant menu, product catalogue, lookbook, event programme, portfolio or annual report. Each leaf has front/back faces, section height viewport*(1+pages*0.8), smoothed progress lerp 0.09, per-leaf eased turn with sin(pi*t) lift, bend and darkening, flat leaves rendered with NO transform/depth for pixel-sharp text, only the top leaf of each pile drawn, whole-pixel recentring closed vs open spread, chapter chips that smooth-scroll to spreads, hover peek, and a phone pin-end pull-up. CSS 3D transforms only, no WebGL. Never gate prices/content behind finishing the scroll, never blur resting text with a permanent transform.",
       "path": "skills/scroll/scroll-menu-book"
     },
     {
       "name": "scroll-tilt-in",
       "category": "scroll",
-      "description": "Build a scroll tilt-in \u2014 a dashboard/product panel that starts tilted back in CSS 3D (perspective 1200px on the wrapper, rotateX 42deg hinged on its bottom edge, scale 0.92, y 80) and flattens to face the reader under a GSAP ScrollTrigger scrub (ease none, top bottom to top 35%, scrub 0.8), shadow deepening as it lands. Use for one SaaS/product hero panel, or per-card with stagger \u226480ms; pinned variant flattens in the first 40% of a pin then holds for feature captions. Never gate information on the tilted state, never pin on mobile (rotateX \u226424deg there), and never transform the panel under reduced motion or no-JS \u2014 it ships flat and JS adds the tilt.",
+      "description": "Build a scroll tilt-in — a dashboard/product panel that starts tilted back in CSS 3D (perspective 1200px on the wrapper, rotateX 42deg hinged on its bottom edge, scale 0.92, y 80) and flattens to face the reader under a GSAP ScrollTrigger scrub (ease none, top bottom to top 35%, scrub 0.8), shadow deepening as it lands. Use for one SaaS/product hero panel, or per-card with stagger ≤80ms; pinned variant flattens in the first 40% of a pin then holds for feature captions. Never gate information on the tilted state, never pin on mobile (rotateX ≤24deg there), and never transform the panel under reduced motion or no-JS — it ships flat and JS adds the tilt.",
       "path": "skills/scroll/scroll-tilt-in"
     },
     {
       "name": "text-roll",
       "category": "text-typography",
-      "description": "Build a text roll on hover \u2014 each letter of a link rolls up and a second copy rolls in from below, staggered letter by letter from the side the pointer entered. Use for nav links, menu items, CTA buttons and oversized footer links on short labels only (1\u20132 words). It must also roll on keyboard focus, touch never delays navigation for it, and reduced motion replaces the roll with a plain colour fade.",
+      "description": "Build a text roll on hover — each letter of a link rolls up and a second copy rolls in from below, staggered letter by letter from the side the pointer entered. Use for nav links, menu items, CTA buttons and oversized footer links on short labels only (1–2 words). It must also roll on keyboard focus, touch never delays navigation for it, and reduced motion replaces the roll with a plain colour fade.",
       "path": "skills/text-typography/text-roll"
     },
     {
       "name": "split-flap",
       "category": "text-typography",
-      "description": "Build a split-flap (Solari) display \u2014 rows of mechanical character cells that flip through their drum to spell a message, for clocks, countdowns, rotating headlines and status boards. Use for ONE headline-scale board per page where \"something just changed / is live\" is the message. Authentic builds cycle forward through intermediate characters with gravity easing \u2014 no bounce \u2014 keep simultaneous flipping cells under ~50, and under reduced motion the value swaps instantly with a proper screen-reader readout.",
+      "description": "Build a split-flap (Solari) display — rows of mechanical character cells that flip through their drum to spell a message, for clocks, countdowns, rotating headlines and status boards. Use for ONE headline-scale board per page where \"something just changed / is live\" is the message. Authentic builds cycle forward through intermediate characters with gravity easing — no bounce — keep simultaneous flipping cells under ~50, and under reduced motion the value swaps instantly with a proper screen-reader readout.",
       "path": "skills/text-typography/split-flap"
     },
     {
       "name": "scroll-text-reveal",
       "category": "text-typography",
-      "description": "Build a scroll text reveal \u2014 one short manifesto paragraph whose words ink in one by one (opacity, optional blur and rise) as scroll drives the timeline, fully reversible. Use for the single belief-carrying paragraph of a page \u2014 manifesto, mission, about intro, product thesis. Scrub 0.6 (never scrub:true), stagger 0.1\u20130.16 at duration 1, fluid clamp() type, a dwell beat at the end, and under reduced motion \u2014 or no-JS \u2014 the paragraph is simply fully legible and static. Also covers gradient-fill mode \u2014 a colour front sweeping through headline glyphs via background-clip text.",
+      "description": "Build a scroll text reveal — one short manifesto paragraph whose words ink in one by one (opacity, optional blur and rise) as scroll drives the timeline, fully reversible. Use for the single belief-carrying paragraph of a page — manifesto, mission, about intro, product thesis. Scrub 0.6 (never scrub:true), stagger 0.1–0.16 at duration 1, fluid clamp() type, a dwell beat at the end, and under reduced motion — or no-JS — the paragraph is simply fully legible and static. Also covers gradient-fill mode — a colour front sweeping through headline glyphs via background-clip text.",
       "path": "skills/text-typography/scroll-text-reveal"
     },
     {
       "name": "inline-images",
       "category": "text-typography",
-      "description": "Build a manifesto headline where small photos sit inline between words like words themselves \u2014 media chips sized in em (0.82em tall, pill or soft-rect, baseline-aligned) inside a fluid sentence, revealed unit-by-unit in reading order with words rising/fading and each chip popping in with a slight overshoot and rotation settle. DOM is the layout, so chips wrap with lines and scale with type; plain-sentence aria-label, fully visible static sentence with no JS or under reduced motion. For hero/about manifesto lines with 3\u20135 chips; not for status labels, long paragraphs, or media that carries essential information.",
+      "description": "Build a manifesto headline where small photos sit inline between words like words themselves — media chips sized in em (0.82em tall, pill or soft-rect, baseline-aligned) inside a fluid sentence, revealed unit-by-unit in reading order with words rising/fading and each chip popping in with a slight overshoot and rotation settle. DOM is the layout, so chips wrap with lines and scale with type; plain-sentence aria-label, fully visible static sentence with no JS or under reduced motion. For hero/about manifesto lines with 3–5 chips; not for status labels, long paragraphs, or media that carries essential information.",
       "path": "skills/text-typography/inline-images"
     },
     {
       "name": "letter-parallax",
       "category": "text-typography",
-      "description": "Build a letter-parallax section \u2014 one giant outlined word (4\u20139 letters) behind a subject image in a depth sandwich (background \u2192 word \u2192 subject \u2192 foreground copy), each letter translating Y at its own alternate-sign rate on one linear scroll scrub (total travel 30\u201390px, \u22640.35em), shearing apart as the section enters/leaves and clicking into a perfectly aligned readable word at progress 0.5, subject drifting at a slower third rate. Includes a portrait cutout / solid sandwich mode (pack #12): giant solid word behind a cut-out portrait/product, optional second word in front, pointer parallax separating the layers. Mobile amplitude cut 40%, static aligned composition under reduced motion. Decorative word only \u2014 never the page's only heading.",
+      "description": "Build a letter-parallax section — one giant outlined word (4–9 letters) behind a subject image in a depth sandwich (background → word → subject → foreground copy), each letter translating Y at its own alternate-sign rate on one linear scroll scrub (total travel 30–90px, ≤0.35em), shearing apart as the section enters/leaves and clicking into a perfectly aligned readable word at progress 0.5, subject drifting at a slower third rate. Includes a portrait cutout / solid sandwich mode (pack #12): giant solid word behind a cut-out portrait/product, optional second word in front, pointer parallax separating the layers. Mobile amplitude cut 40%, static aligned composition under reduced motion. Decorative word only — never the page's only heading.",
       "path": "skills/text-typography/letter-parallax"
     },
     {
       "name": "organic-shimmer",
       "category": "text-typography",
-      "description": "Build organic shimmer (border beam) \u2014 light with a bright head, fading tail and halo spill laps one card's border autonomously via a conic-gradient wedge and ring mask, lit arc 15\u201325% of the lap, 4\u201314s per lap. Use for one featured/pricing/AI card per viewport on dark surfaces. Router \u2014 cursor lights a frosted grid = frosted-glass-glow; light laps one card by itself = this. Never on ordinary cards, never multiple beams competing, never the only state indicator, static gradient border under reduced motion.",
+      "description": "Build organic shimmer (border beam) — light with a bright head, fading tail and halo spill laps one card's border autonomously via a conic-gradient wedge and ring mask, lit arc 15–25% of the lap, 4–14s per lap. Use for one featured/pricing/AI card per viewport on dark surfaces. Router — cursor lights a frosted grid = frosted-glass-glow; light laps one card by itself = this. Never on ordinary cards, never multiple beams competing, never the only state indicator, static gradient border under reduced motion.",
       "path": "skills/text-typography/organic-shimmer"
     },
     {
       "name": "shimmer-text",
       "category": "text-typography",
-      "description": "Build shimmer text \u2014 a soft-edged highlight sweeping through a short status label (\"Searching the web\", \"Generating\u2026\") via background-clip:text, feathered gradient geometry, 1.5\u20132s linear with a rest beat. Use only for indeterminate, verb-ing status where no progress is measurable. It now semantically means \"AI/model is working\" \u2014 never use it decoratively on headlines, never for measurable progress (progress bar) or known-layout loading (skeleton), one at a time, removed the moment work finishes.",
+      "description": "Build shimmer text — a soft-edged highlight sweeping through a short status label (\"Searching the web\", \"Generating…\") via background-clip:text, feathered gradient geometry, 1.5–2s linear with a rest beat. Use only for indeterminate, verb-ing status where no progress is measurable. It now semantically means \"AI/model is working\" — never use it decoratively on headlines, never for measurable progress (progress bar) or known-layout loading (skeleton), one at a time, removed the moment work finishes.",
       "path": "skills/text-typography/shimmer-text"
     },
     {
       "name": "svg-line-draw",
       "category": "text-typography",
-      "description": "Build an SVG line-draw illustration animation \u2014 monoline artwork strokes sketch themselves in with drawing-order choreography (outline before detail, hand order not DOM order), constant pen speed (duration proportional to real path length, clamped 0.3-2.5s per path, never normalised same-duration), 70-85% stroke overlap, colour fill fading in after the line over 300-600ms, total 1.5-3.5s hero or 0.6-1.2s icon. Triggers scroll-enter once, scroll-scrub, or hover/focus replay. Path budget 60 hero / 12 card, round caps, finished artwork under reduced motion and no-JS. Includes the route/map mode (pack #12): one section-scoped journey path draws under scroll over a faint ghost route, a marker rides the real geometry with heading, and arc-length-true waypoints ignite and swap panels from the same progress clock.",
+      "description": "Build an SVG line-draw illustration animation — monoline artwork strokes sketch themselves in with drawing-order choreography (outline before detail, hand order not DOM order), constant pen speed (duration proportional to real path length, clamped 0.3-2.5s per path, never normalised same-duration), 70-85% stroke overlap, colour fill fading in after the line over 300-600ms, total 1.5-3.5s hero or 0.6-1.2s icon. Triggers scroll-enter once, scroll-scrub, or hover/focus replay. Path budget 60 hero / 12 card, round caps, finished artwork under reduced motion and no-JS. Includes the route/map mode (pack #12): one section-scoped journey path draws under scroll over a faint ghost route, a marker rides the real geometry with heading, and arc-length-true waypoints ignite and swap panels from the same progress clock.",
       "path": "skills/text-typography/svg-line-draw"
     },
     {
       "name": "text-pressure",
       "category": "text-typography",
-      "description": "Build a text pressure headline \u2014 per-letter spans of a variable font (Roboto Flex wdth/wght/slnt) swell wider, heavier and slanted near the pointer and squeeze back at rest, optionally fitted so total line width stays constant like a poster. Use for ONE display headline hero of 1\u20134 short lines. Hard limits \u2014 needs a real wdth+wght variable font (transform scaleX fakes look wrong), \u2264 ~60 characters total, never body copy, links or buttons, and reduced motion gets a fitted static frame with no idle wave.",
+      "description": "Build a text pressure headline — per-letter spans of a variable font (Roboto Flex wdth/wght/slnt) swell wider, heavier and slanted near the pointer and squeeze back at rest, optionally fitted so total line width stays constant like a poster. Use for ONE display headline hero of 1–4 short lines. Hard limits — needs a real wdth+wght variable font (transform scaleX fakes look wrong), ≤ ~60 characters total, never body copy, links or buttons, and reduced motion gets a fitted static frame with no idle wave.",
       "path": "skills/text-typography/text-pressure"
     },
     {
       "name": "text-reveal",
       "category": "text-typography",
-      "description": "Build a trailing-line text reveal \u2014 a 2\u20134 line greeting or headline where each line rises from behind a clipped mask (yPercent 110\u21920, expo.out) and the second line trails 60\u2013120ms behind the first, overlap ratio 0.1\u20130.2, once on arrival, never scrubbed. Includes a blur-focus mode (pack #12): headline chars sharpen from blur(12\u201320px) to 0 with a 24\u201345ms stagger, plus an SVG gooey focus tier \u2014 mask rise is editorial, blur focus is cinematic/tech. Use for greetings, hero headline+subline and section title+standfirst; image cards unmasking is mask-reveal, a paragraph inking under scroll is 10-scroll-text-reveal, and reduced motion gets the text immediately.",
+      "description": "Build a trailing-line text reveal — a 2–4 line greeting or headline where each line rises from behind a clipped mask (yPercent 110→0, expo.out) and the second line trails 60–120ms behind the first, overlap ratio 0.1–0.2, once on arrival, never scrubbed. Includes a blur-focus mode (pack",
       "path": "skills/text-typography/text-reveal"
     },
     {
       "name": "text-scramble",
       "category": "text-typography",
-      "description": "Build a text scramble (decode) effect \u2014 headline letters churn through random glyphs, then lock in one by one behind a front sweeping left to right, with the unresolved glyphs rendered as a muted noise layer. Use for ONE headline, name, role-rotator or nav/CTA rollover on technical, precise, underground-feeling brands. Monospace uppercase by default, strings \u2264 ~40 chars on one line, duration 1\u20132.5s with ease \"none\", and under prefers-reduced-motion there is no scramble at all \u2014 the final text appears instantly. The scrambling layer is always aria-hidden with the real text available to assistive tech.",
+      "description": "Build a text scramble (decode) effect — headline letters churn through random glyphs, then lock in one by one behind a front sweeping left to right, with the unresolved glyphs rendered as a muted noise layer. Use for ONE headline, name, role-rotator or nav/CTA rollover on technical, precise, underground-feeling brands. Monospace uppercase by default, strings ≤ ~40 chars on one line, duration 1–2.5s with ease \"none\", and under prefers-reduced-motion there is no scramble at all — the final text appears instantly. The scrambling layer is always aria-hidden with the real text available to assistive tech.",
       "path": "skills/text-typography/text-scramble"
     },
     {
       "name": "holographic-card",
       "category": "cards-gallery",
-      "description": "Build a holographic card \u2014 a physical-feeling card that tilts in 3D toward the cursor while a rainbow foil layer shifts under it and a glare tracks the pointer. Use for ONE hero object per section \u2014 a product card, pricing tier, membership/ticket card or collectible. Desktop fine-pointer tilt; touch gets a static foil angle, reduced motion gets a parked still card, and live text never sits directly on the foil layer. Also includes component tilt mode (no foil) for UI/credit/product cards in grids \u2014 6\u201310\u00b0 tilt, tracking glare capped 0.25\u20130.4, one active card at a time.",
+      "description": "Build a holographic card — a physical-feeling card that tilts in 3D toward the cursor while a rainbow foil layer shifts under it and a glare tracks the pointer. Use for ONE hero object per section — a product card, pricing tier, membership/ticket card or collectible. Desktop fine-pointer tilt; touch gets a static foil angle, reduced motion gets a parked still card, and live text never sits directly on the foil layer. Also includes component tilt mode (no foil) for UI/credit/product cards in grids — 6–10° tilt, tracking glare capped 0.25–0.4, one active card at a time.",
       "path": "skills/cards-gallery/holographic-card"
     },
     {
       "name": "image-trail",
       "category": "cards-gallery",
-      "description": "Build an image trail \u2014 small images spawn along the cursor's path inside a hero, pop in, linger briefly and fade away, each new image stacked on top. Use for ONE playful hero or portfolio-index section on desktop fine-pointer pages (creative studio, photographer, fashion, music). Never page-wide, never on touch, never under reduced motion, and images are pooled DOM nodes \u2014 never created or destroyed per spawn.",
+      "description": "Build an image trail — small images spawn along the cursor's path inside a hero, pop in, linger briefly and fade away, each new image stacked on top. Use for ONE playful hero or portfolio-index section on desktop fine-pointer pages (creative studio, photographer, fashion, music). Never page-wide, never on touch, never under reduced motion, and images are pooled DOM nodes — never created or destroyed per spawn.",
       "path": "skills/cards-gallery/image-trail"
     },
     {
       "name": "cover-flow",
       "category": "cards-gallery",
-      "description": "Build a Cover Flow \u2014 a 3D carousel where the centre item faces the viewer flat and pops forward while neighbours angle away, overlap and recede, driven continuously by drag, wheel, keys or click. Use for browsing a visually recognisable collection (albums, products, testimonials, portfolio pieces) of about 5\u201315 items. Never for text-heavy cards or side-by-side comparison, and never autoplay it for reduced-motion users.",
+      "description": "Build a Cover Flow — a 3D carousel where the centre item faces the viewer flat and pops forward while neighbours angle away, overlap and recede, driven continuously by drag, wheel, keys or click. Use for browsing a visually recognisable collection (albums, products, testimonials, portfolio pieces) of about 5–15 items. Never for text-heavy cards or side-by-side comparison, and never autoplay it for reduced-motion users.",
       "path": "skills/cards-gallery/cover-flow"
     },
     {
       "name": "hover-image-reveal",
       "category": "cards-gallery",
-      "description": "Build a hover image reveal list \u2014 an editorial text-only index (projects, services, posts) where hovering a row makes one floating image preview chase the cursor with lag and velocity tilt, while the other rows dim. Use for scannable title lists on desktop fine-pointer setups, with all preview images preloaded. Never the only way to see an image: touch gets inline thumbnails, keyboard focus gets an anchored reveal, and reduced-motion users get the static thumbnail mode with no follower.",
+      "description": "Build a hover image reveal list — an editorial text-only index (projects, services, posts) where hovering a row makes one floating image preview chase the cursor with lag and velocity tilt, while the other rows dim. Use for scannable title lists on desktop fine-pointer setups, with all preview images preloaded. Never the only way to see an image: touch gets inline thumbnails, keyboard focus gets an anchored reveal, and reduced-motion users get the static thumbnail mode with no follower.",
       "path": "skills/cards-gallery/hover-image-reveal"
     },
     {
       "name": "3d-carousel-cylinder",
       "category": "cards-gallery",
-      "description": "Build a 3D carousel cylinder \u2014 portfolio cards stand on a closed ring at a derived radius and a pinned, scroll-scrubbed section rotates the whole ring so cards come to the front, wrap around the sides and loop endlessly. Use for a showpiece portfolio/case-study section on desktop (activates \u2265900px only). Radius is always derived from card width, gap and count \u2014 never guessed; no pin and no rotation under prefers-reduced-motion or below the width gate, where a swipe row or grid replaces it. Drag ring mode (pack #8) swaps the scroll driver for drag/flick inertia, idle auto-rotate and snap on the same ring geometry.",
+      "description": "Build a 3D carousel cylinder — portfolio cards stand on a closed ring at a derived radius and a pinned, scroll-scrubbed section rotates the whole ring so cards come to the front, wrap around the sides and loop endlessly. Use for a showpiece portfolio/case-study section on desktop (activates ≥900px only). Radius is always derived from card width, gap and count — never guessed; no pin and no rotation under prefers-reduced-motion or below the width gate, where a swipe row or grid replaces it. Drag ring mode (pack #8) swaps the scroll driver for drag/flick inertia, idle auto-rotate and snap on the same ring geometry.",
       "path": "skills/cards-gallery/3d-carousel-cylinder"
     },
     {
@@ -504,175 +504,175 @@
     {
       "name": "helix-gallery",
       "category": "cards-gallery",
-      "description": "Build a helix gallery \u2014 DOM photo cards wound around a vertical axis as a 3D spiral (about 40 degrees of rotation and one vertical rise step per card), driven by one progress value that is the front-card index, so scrolling a pinned section winds the tower and cards pass front-centre in sequence. Per-card translate3d/rotateY, occlusion (z-index from cos) and dimming (brightness from cos) are computed every frame \u2014 nothing is set once and no parent ring spins. Includes integer snap, horizontal drag with momentum, velocity coil-stretch and lean, pointer tilt, keyboard arrows/Home/End, and a plain linked grid as the no-JS/reduced-motion state. Use for a long photo sequence (18-60 cards) that should climb through turns; not the closed looping ring of 3d-carousel-cylinder and not the user-driven row of cover-flow.",
+      "description": "Build a helix gallery — DOM photo cards wound around a vertical axis as a 3D spiral (about 40 degrees of rotation and one vertical rise step per card), driven by one progress value that is the front-card index, so scrolling a pinned section winds the tower and cards pass front-centre in sequence. Per-card translate3d/rotateY, occlusion (z-index from cos) and dimming (brightness from cos) are computed every frame — nothing is set once and no parent ring spins. Includes integer snap, horizontal drag with momentum, velocity coil-stretch and lean, pointer tilt, keyboard arrows/Home/End, and a plain linked grid as the no-JS/reduced-motion state. Use for a long photo sequence (18-60 cards) that should climb through turns; not the closed looping ring of 3d-carousel-cylinder and not the user-driven row of cover-flow.",
       "path": "skills/cards-gallery/helix-gallery"
     },
     {
       "name": "scattered-gallery",
       "category": "cards-gallery",
-      "description": "Build a scattered-photo gallery section \u2014 8\u201314 independent photos hand-placed at authored slots (varied x/y, width, \u22126\u00b0\u20266\u00b0 rotation, z-order) across a 70\u2013100svh stage; pointing at, focusing, or tapping one brings it forward (scale 1.04\u20131.08, rotation to 0, deepened shadow, caption fades in) while every sibling dims to 0.25\u20130.4 opacity, desaturates and shrinks slightly, with 60\u201390ms hover-intent and 120ms leave-grace so sweeping across the scatter never strobes. Optional \u00b18px depth parallax by z. Collapses to a 2-column offset grid with tap-to-isolate on phones. For many-photo mood/portfolio walls; not for one-photo semantic isolation (spotlight-hover) or list-row previews (hover-image-reveal).",
+      "description": "Build a scattered-photo gallery section — 8–14 independent photos hand-placed at authored slots (varied x/y, width, −6°…6° rotation, z-order) across a 70–100svh stage; pointing at, focusing, or tapping one brings it forward (scale 1.04–1.08, rotation to 0, deepened shadow, caption fades in) while every sibling dims to 0.25–0.4 opacity, desaturates and shrinks slightly, with 60–90ms hover-intent and 120ms leave-grace so sweeping across the scatter never strobes. Optional ±8px depth parallax by z. Collapses to a 2-column offset grid with tap-to-isolate on phones. For many-photo mood/portfolio walls; not for one-photo semantic isolation (spotlight-hover) or list-row previews (hover-image-reveal).",
       "path": "skills/cards-gallery/scattered-gallery"
     },
     {
       "name": "spotlight-hover",
       "category": "cards-gallery",
-      "description": "Build a spotlight-hover scene \u2014 an editorial interior (or product-anatomy) photograph carrying 3\u20136 semantic tags on real pieces; hovering, keyboard-focusing or tapping a tag dims the whole scene except that piece, which stays full-brightness via a registered traced/alpha cutout layer above the dim overlay, while a caption/price card crossfades in a fixed slot. Hover-intent delay, focus-visible parity, tap-toggle on touch, aria-pressed tags and a polite live caption. Hard limits \u2014 one scene per viewport, 3\u20136 pieces max, piece information never hover-only, and this is object isolation, not a pointer-following torch (that is spotlight-mask-reveal).",
+      "description": "Build a spotlight-hover scene — an editorial interior (or product-anatomy) photograph carrying 3–6 semantic tags on real pieces; hovering, keyboard-focusing or tapping a tag dims the whole scene except that piece, which stays full-brightness via a registered traced/alpha cutout layer above the dim overlay, while a caption/price card crossfades in a fixed slot. Hover-intent delay, focus-visible parity, tap-toggle on touch, aria-pressed tags and a polite live caption. Hard limits — one scene per viewport, 3–6 pieces max, piece information never hover-only, and this is object isolation, not a pointer-following torch (that is spotlight-mask-reveal).",
       "path": "skills/cards-gallery/spotlight-hover"
     },
     {
       "name": "stack-shuffle",
       "category": "cards-gallery",
-      "description": "Build a stack shuffle \u2014 a pinned deck of 4\u20137 cards where each scroll segment sends the top card out on a sideways arc, swaps its z-index to the back exactly at the arc apex, and settles it behind while the remaining cards promote one slot forward, cycling until the original order is restored. Use for a finite set the visitor cycles through (testimonials, a seasonal menu, portfolio pieces, field notes) in one editorial section. Hard limits \u2014 4\u20137 cards maximum, one pinned deck per page, transform/opacity/z-index only, the swap happens at the apex and nowhere else, scroll-up must reverse the same arc exactly, and under prefers-reduced-motion or no-JS the deck becomes a plain readable list with no pin.",
+      "description": "Build a stack shuffle — a pinned deck of 4–7 cards where each scroll segment sends the top card out on a sideways arc, swaps its z-index to the back exactly at the arc apex, and settles it behind while the remaining cards promote one slot forward, cycling until the original order is restored. Use for a finite set the visitor cycles through (testimonials, a seasonal menu, portfolio pieces, field notes) in one editorial section. Hard limits — 4–7 cards maximum, one pinned deck per page, transform/opacity/z-index only, the swap happens at the apex and nowhere else, scroll-up must reverse the same arc exactly, and under prefers-reduced-motion or no-JS the deck becomes a plain readable list with no pin.",
       "path": "skills/cards-gallery/stack-shuffle"
     },
     {
       "name": "magnetic-button",
       "category": "micro-interactions",
-      "description": "Build a magnetic button \u2014 a primary CTA that leans toward the cursor when it comes close, with a parallax label, then springs back on leave. Use when a landing page needs ONE hero or primary call-to-action to feel physical and premium (agency, portfolio, product hero, booking/contact CTA). Desktop fine-pointer only; never on touch, never on more than 2 buttons per page, never when reduced motion is preferred.",
+      "description": "Build a magnetic button — a primary CTA that leans toward the cursor when it comes close, with a parallax label, then springs back on leave. Use when a landing page needs ONE hero or primary call-to-action to feel physical and premium (agency, portfolio, product hero, booking/contact CTA). Desktop fine-pointer only; never on touch, never on more than 2 buttons per page, never when reduced motion is preferred.",
       "path": "skills/micro-interactions/magnetic-button"
     },
     {
       "name": "dock-magnification",
       "category": "micro-interactions",
-      "description": "Build a macOS-style magnifying dock \u2014 a glass row of icon buttons where each icon grows and lifts as a smooth cosine/squared function of pointer distance (peak 1.6, reach 120px), with a tooltip label above the hovered or focused icon. Use for a small launcher or primary nav of 5\u201311 icon items on desktop. Icons only, never text links; no magnification at all on touch or for reduced-motion users.",
+      "description": "Build a macOS-style magnifying dock — a glass row of icon buttons where each icon grows and lifts as a smooth cosine/squared function of pointer distance (peak 1.6, reach 120px), with a tooltip label above the hovered or focused icon. Use for a small launcher or primary nav of 5–11 icon items on desktop. Icons only, never text links; no magnification at all on touch or for reduced-motion users.",
       "path": "skills/micro-interactions/dock-magnification"
     },
     {
       "name": "flip-animation",
       "category": "micro-interactions",
-      "description": "Build FLIP layout animation with the GSAP Flip plugin \u2014 when a grid is filtered, sorted or toggled, surviving tiles glide from their old positions to their new ones while leavers fade in place and enterers fade/scale in. Use for filterable portfolios, shop grids, galleries, shuffles and view toggles where users must track where items went. Never for pagination (new data has no constancy to preserve) or 100+ tile grids; under reduced motion the change applies instantly with duration 0.",
+      "description": "Build FLIP layout animation with the GSAP Flip plugin — when a grid is filtered, sorted or toggled, surviving tiles glide from their old positions to their new ones while leavers fade in place and enterers fade/scale in. Use for filterable portfolios, shop grids, galleries, shuffles and view toggles where users must track where items went. Never for pagination (new data has no constancy to preserve) or 100+ tile grids; under reduced motion the change applies instantly with duration 0.",
       "path": "skills/micro-interactions/flip-animation"
     },
     {
       "name": "checkbox-check",
       "category": "micro-interactions",
-      "description": "Build a checkbox whose craft detail is that the tick draws itself stroke-by-stroke like a hand \u2014 stroked SVG path with pathLength=1, dashoffset 1\u21920 over 260\u2013300ms starting 40\u201360ms after the box fill lands, erase faster (160\u2013200ms) on uncheck. Use for form checkboxes, filters, todo lists and settings that save on submit, dozens per page. Native input stays the single source of truth (Space, form submission, checked/mixed announcements free); visually-hidden input + sibling box + inline SVG, focus ring proxied to the box, \u226544px label target, reduced motion swaps state instantly with no half-drawn tick.",
+      "description": "Build a checkbox whose craft detail is that the tick draws itself stroke-by-stroke like a hand — stroked SVG path with pathLength=1, dashoffset 1→0 over 260–300ms starting 40–60ms after the box fill lands, erase faster (160–200ms) on uncheck. Use for form checkboxes, filters, todo lists and settings that save on submit, dozens per page. Native input stays the single source of truth (Space, form submission, checked/mixed announcements free); visually-hidden input + sibling box + inline SVG, focus ring proxied to the box, ≥44px label target, reduced motion swaps state instantly with no half-drawn tick.",
       "path": "skills/micro-interactions/checkbox-check"
     },
     {
       "name": "confetti-burst",
       "category": "micro-interactions",
-      "description": "Build a confetti burst anchored to the button that earned it (Publish, purchase, completion), where pieces launch in an upward cone, fall back under gravity and settle on the button's top edge before fading \u2014 the landing is the craft detail a plain library burst skips. Use once per real achievement, 60\u2013100 pieces, \u226430 settled, gravity 900\u20131400px/s\u00b2, restitution 0.25\u20130.4, hold 0.6\u20131.2s then fade. Never on every click, never from screen centre, never under reduced motion (success state + aria-live instead), and canvas-confetti alone cannot settle \u2014 that tier needs the custom collision recipe.",
+      "description": "Build a confetti burst anchored to the button that earned it (Publish, purchase, completion), where pieces launch in an upward cone, fall back under gravity and settle on the button's top edge before fading — the landing is the craft detail a plain library burst skips. Use once per real achievement, 60–100 pieces, ≤30 settled, gravity 900–1400px/s², restitution 0.25–0.4, hold 0.6–1.2s then fade. Never on every click, never from screen centre, never under reduced motion (success state + aria-live instead), and canvas-confetti alone cannot settle — that tier needs the custom collision recipe.",
       "path": "skills/micro-interactions/confetti-burst"
     },
     {
       "name": "dot-matrix-icons",
       "category": "micro-interactions",
-      "description": "Build dot-matrix icons \u2014 feature-card icons constructed from a 16x16 dot grid over a faint matrix bed (off-dots at 8-14% opacity), blooming in by distance-from-centre stagger (total under 0.9s, slight back-out overshoot) once on scroll into view, then morphing to a second icon on hover/focus by grid index (same 256 dots grow/shrink between shapes, 0.45s). Use for 4-6 feature, service or empty-state icons at 56px and up with a text label carrying the meaning; never for nav/tab glyphs, icon-only controls, or meaning carried by dots alone.",
+      "description": "Build dot-matrix icons — feature-card icons constructed from a 16x16 dot grid over a faint matrix bed (off-dots at 8-14% opacity), blooming in by distance-from-centre stagger (total under 0.9s, slight back-out overshoot) once on scroll into view, then morphing to a second icon on hover/focus by grid index (same 256 dots grow/shrink between shapes, 0.45s). Use for 4-6 feature, service or empty-state icons at 56px and up with a text label carrying the meaning; never for nav/tab glyphs, icon-only controls, or meaning carried by dots alone. Includes a loader mode (pack",
       "path": "skills/micro-interactions/dot-matrix-icons"
     },
     {
       "name": "draggable-stickers",
       "category": "micro-interactions",
-      "description": "Build draggable stickers \u2014 a bounded board (classically a footer) scattered with die-cut stickers the visitor can grab, throw with inertia, and watch land at random slight angles. Use as the playful last band of a page for travel, studio, services or perks brands where nothing essential lives only on a sticker. GSAP Draggable + InertiaPlugin; stickers only get touch-action none (never the board), links fire on tap not drag, and reduced motion keeps the drag but kills throw, lift and wobble.",
+      "description": "Build draggable stickers — a bounded board (classically a footer) scattered with die-cut stickers the visitor can grab, throw with inertia, and watch land at random slight angles. Use as the playful last band of a page for travel, studio, services or perks brands where nothing essential lives only on a sticker. GSAP Draggable + InertiaPlugin; stickers only get touch-action none (never the board), links fire on tap not drag, and reduced motion keeps the drag but kills throw, lift and wobble.",
       "path": "skills/micro-interactions/draggable-stickers"
     },
     {
       "name": "dropdown-morph",
       "category": "micro-interactions",
-      "description": "Build a dropdown/popover that grows out of its trigger \u2014 origin-anchored scale 0.95\u21921 (never scale 0) with transform-origin at the trigger corner, 150\u2013200ms decelerating enter, 100\u2013150ms accelerating exit back into the button; or the true-morph grade where the button surface itself becomes the menu (geometry + border-radius interpolate, items fade in delayed). Use for menus/popovers anchored to a button, FAB or chip. Centred dialogs scale from centre (not this); layout moves between states are the FLIP skill.",
+      "description": "Build a dropdown/popover that grows out of its trigger — origin-anchored scale 0.95→1 (never scale 0) with transform-origin at the trigger corner, 150–200ms decelerating enter, 100–150ms accelerating exit back into the button; or the true-morph grade where the button surface itself becomes the menu (geometry + border-radius interpolate, items fade in delayed). Use for menus/popovers anchored to a button, FAB or chip. Centred dialogs scale from centre (not this); layout moves between states are the FLIP skill.",
       "path": "skills/micro-interactions/dropdown-morph"
     },
     {
       "name": "elastic-overscroll",
       "category": "micro-interactions",
-      "description": "Build elastic overscroll for a custom drag surface or app panel \u2014 content pulled past its end against growing rubber-band resistance (Apple c about 0.55, or capped 64\u2013110px stretch), then a critically damped velocity-aware spring back over 0.3\u20130.4s, paired with overscroll-behavior contain. Custom drag surfaces and app-shell panels only, never hand-rolled over native page scroll. Reduced motion is a hard stop with zero stretch, and overscroll never gates an action.",
+      "description": "Build elastic overscroll for a custom drag surface or app panel — content pulled past its end against growing rubber-band resistance (Apple c about 0.55, or capped 64–110px stretch), then a critically damped velocity-aware spring back over 0.3–0.4s, paired with overscroll-behavior contain. Custom drag surfaces and app-shell panels only, never hand-rolled over native page scroll. Reduced motion is a hard stop with zero stretch, and overscroll never gates an action.",
       "path": "skills/micro-interactions/elastic-overscroll"
     },
     {
       "name": "empty-state-transition",
       "category": "micro-interactions",
-      "description": "Build the list-to-empty handover so deleting or completing the last item never snaps to an empty message \u2014 the item exits in 180\u2013240ms ease-in, the container height morphs measured from-to in 300\u2013420ms starting about 40 percent into the exit, and the empty icon, message and call to action fade and rise in at about 70 percent settled, total under 650ms, direction-agnostic when the empty state is taller than one row and reversed on first item added. Use only at the empty and non-empty boundary of a list, inbox, cart or task queue; survivor glide on ordinary removals is flip-animation and loading handover is skeleton-reveal. Focus moves to the empty heading and a polite status announces emptiness, and reduced motion gets an instant swap or 120ms fade with no height animation.",
+      "description": "Build the list-to-empty handover so deleting or completing the last item never snaps to an empty message — the item exits in 180–240ms ease-in, the container height morphs measured from-to in 300–420ms starting about 40 percent into the exit, and the empty icon, message and call to action fade and rise in at about 70 percent settled, total under 650ms, direction-agnostic when the empty state is taller than one row and reversed on first item added. Use only at the empty and non-empty boundary of a list, inbox, cart or task queue; survivor glide on ordinary removals is flip-animation and loading handover is skeleton-reveal. Focus moves to the empty heading and a polite status announces emptiness, and reduced motion gets an instant swap or 120ms fade with no height animation.",
       "path": "skills/micro-interactions/empty-state-transition"
     },
     {
       "name": "error-shake",
       "category": "micro-interactions",
-      "description": "Build a form error shake whose amplitude decays (\u22128/+7/\u22125/+3/\u22121px over 400ms) so it reads as a human head-shake, not a robotic alarm, always paired with red border, icon and a fix-it message wired with aria-invalid and aria-describedby. Use for failed validation on submit or blur; never shake on every keystroke, never without a text message, and never under reduced motion.",
+      "description": "Build a form error shake whose amplitude decays (−8/+7/−5/+3/−1px over 400ms) so it reads as a human head-shake, not a robotic alarm, always paired with red border, icon and a fix-it message wired with aria-invalid and aria-describedby. Use for failed validation on submit or blur; never shake on every keystroke, never without a text message, and never under reduced motion.",
       "path": "skills/micro-interactions/error-shake"
     },
     {
       "name": "gooey-plus-reveal",
       "category": "micro-interactions",
-      "description": "Build a gooey plus reveal \u2014 a plus/FAB button expands into 3\u20136 speed-dial actions that ooze out of the trigger through a liquid neck (SVG goo filter, feGaussianBlur + feColorMatrix alpha threshold 18\u22127 / 19\u22129) that stretches, thins and pinches off, instead of icons merely fading in. Use for one primary-create affordance per screen, split-layer architecture (filtered blobs + unfiltered buttons/labels/focus), stagger 50\u201380ms, overshoot easing, plus rotates 45\u00b0 to X. Never more than 6 actions (use a menu), never text/icons inside the filtered layer, never display:none the defs SVG, and reduced motion removes goo and travel entirely \u2014 actions fade in place.",
+      "description": "Build a gooey plus reveal — a plus/FAB button expands into 3–6 speed-dial actions that ooze out of the trigger through a liquid neck (SVG goo filter, feGaussianBlur + feColorMatrix alpha threshold 18−7 / 19−9) that stretches, thins and pinches off, instead of icons merely fading in. Use for one primary-create affordance per screen, split-layer architecture (filtered blobs + unfiltered buttons/labels/focus), stagger 50–80ms, overshoot easing, plus rotates 45° to X. Never more than 6 actions (use a menu), never text/icons inside the filtered layer, never display:none the defs SVG, and reduced motion removes goo and travel entirely — actions fade in place.",
       "path": "skills/micro-interactions/gooey-plus-reveal"
     },
     {
       "name": "hold-to-confirm",
       "category": "micro-interactions",
-      "description": "Build a hold-to-confirm destructive button whose craft detail is that the fill progress is itself the cancel affordance \u2014 press and hold fills in about 1000ms by default, release early drains in 180 to 260ms and nothing happens. Includes duration by stakes, immediate press feedback, keyboard hold parity, Undo after commit, and a mandatory non-hold alternative route such as a confirm dialog. Never use hold as the only path, never exceed about 2 seconds, and use typed confirmation for genuinely irreversible actions.",
+      "description": "Build a hold-to-confirm destructive button whose craft detail is that the fill progress is itself the cancel affordance — press and hold fills in about 1000ms by default, release early drains in 180 to 260ms and nothing happens. Includes duration by stakes, immediate press feedback, keyboard hold parity, Undo after commit, and a mandatory non-hold alternative route such as a confirm dialog. Never use hold as the only path, never exceed about 2 seconds, and use typed confirmation for genuinely irreversible actions.",
       "path": "skills/micro-interactions/hold-to-confirm"
     },
     {
       "name": "icon-swap",
       "category": "micro-interactions",
-      "description": "Build an icon state swap (play/pause, copy/copied, sun/moon, eye/eye-off) where the outgoing glyph shrinks, fades and blurs out while the incoming glyph grows in from small and blurred in the same slot \u2014 300ms, scale 0.25 to 1, blur 4px to 0, full overlap, symmetric and interruptible. Use for infrequent meaningful toggles only; never for tab/nav icons, hover row actions, or with bounce.",
+      "description": "Build an icon state swap (play/pause, copy/copied, sun/moon, eye/eye-off) where the outgoing glyph shrinks, fades and blurs out while the incoming glyph grows in from small and blurred in the same slot — 300ms, scale 0.25 to 1, blur 4px to 0, full overlap, symmetric and interruptible. Use for infrequent meaningful toggles only; never for tab/nav icons, hover row actions, or with bounce.",
       "path": "skills/micro-interactions/icon-swap"
     },
     {
       "name": "input-clear-dissolve",
       "category": "micro-interactions",
-      "description": "Build a search-input clear button where the cleared words dissolve one by one, each with its own soft shadow that spreads as it evaporates (mirror overlay, 350\u2013450ms per word, 40\u201370ms stagger, state resets instantly while only the ghost lingers). Use for search/filter inputs with a clear (\u00d7) button; never on password or sensitive fields, never delaying the actual clear, instant under reduced motion.",
+      "description": "Build a search-input clear button where the cleared words dissolve one by one, each with its own soft shadow that spreads as it evaporates (mirror overlay, 350–450ms per word, 40–70ms stagger, state resets instantly while only the ghost lingers). Use for search/filter inputs with a clear (×) button; never on password or sensitive fields, never delaying the actual clear, instant under reduced motion.",
       "path": "skills/micro-interactions/input-clear-dissolve"
     },
     {
       "name": "learn-more-hover",
       "category": "micro-interactions",
-      "description": "Build a \"Learn more \u2192\" pill link whose craft detail is that the arrow opens \u2014 the shaft grows ~8px while the head travels the same distance so the arrow stays welded, instead of the whole glyph nudging right. Fast stretch in (0.35s power3.out), slower elastic settle back (0.8s), label nudges 1\u20132px, fill flood leads by 40\u201360ms. Pure-CSS build, repeatable on every link in a grid; focus-visible gets the same grown state, hover-none shows the full arrow at rest, reduced motion removes stretch and elastic entirely.",
+      "description": "Build a \"Learn more →\" pill link whose craft detail is that the arrow opens — the shaft grows ~8px while the head travels the same distance so the arrow stays welded, instead of the whole glyph nudging right. Fast stretch in (0.35s power3.out), slower elastic settle back (0.8s), label nudges 1–2px, fill flood leads by 40–60ms. Pure-CSS build, repeatable on every link in a grid; focus-visible gets the same grown state, hover-none shows the full arrow at rest, reduced motion removes stretch and elastic entirely.",
       "path": "skills/micro-interactions/learn-more-hover"
     },
     {
       "name": "like-button",
       "category": "micro-interactions",
-      "description": "Build a like/reaction button whose craft detail is a sequenced celebration \u2014 heart dips (fill flips hidden inside the dip), a ring expands and hollows, 8 particles scatter at alternating distances, heart pops with overshoot to 1.25 \u2014 all in \u2264600ms, burst only on unliked\u2192liked, never on render or unlike. Use for likes, favourites, bookmarks and upvotes in feeds, cards and comments. Real button with aria-pressed and a fixed label; reduced motion gets an instant fill swap with nothing spawned.",
+      "description": "Build a like/reaction button whose craft detail is a sequenced celebration — heart dips (fill flips hidden inside the dip), a ring expands and hollows, 8 particles scatter at alternating distances, heart pops with overshoot to 1.25 — all in ≤600ms, burst only on unliked→liked, never on render or unlike. Use for likes, favourites, bookmarks and upvotes in feeds, cards and comments. Real button with aria-pressed and a fixed label; reduced motion gets an instant fill swap with nothing spawned.",
       "path": "skills/micro-interactions/like-button"
     },
     {
       "name": "micro-interactions",
       "category": "micro-interactions",
-      "description": "The craft layer for UI components \u2014 route any page, app screen or component set through the 29 high-craft micro-interaction skills (toast, checkbox-check, like-button, error-shake, skeleton-reveal, dropdown-morph, theme-switch-reveal, swipe-actions, empty-state-transition and siblings) plus component tilt mode in holographic-card. Use whenever building or polishing real UI \u2014 forms, feeds, dashboards, settings, product cards, navigation \u2014 not just hero sections. Thesis \u2014 primary motion + secondary craft detail + imperfect physics; AI ships layer 1 and skips layer 2 unless asked, and this skill is the ask. One craft detail per component, many per page, frequency scales duration, reduced-motion and accessibility floor always.",
+      "description": "The craft layer for UI components — route any page, app screen or component set through the 29 high-craft micro-interaction skills (toast, checkbox-check, like-button, error-shake, skeleton-reveal, dropdown-morph, theme-switch-reveal, swipe-actions, empty-state-transition and siblings) plus component tilt mode in holographic-card. Use whenever building or polishing real UI — forms, feeds, dashboards, settings, product cards, navigation — not just hero sections. Thesis — primary motion + secondary craft detail + imperfect physics; AI ships layer 1 and skips layer 2 unless asked, and this skill is the ask. One craft detail per component, many per page, frequency scales duration, reduced-motion and accessibility floor always.",
       "path": "skills/micro-interactions/micro-interactions"
     },
     {
       "name": "multi-selection-stack",
       "category": "micro-interactions",
-      "description": "Build multi-selection where each selected file or photo flies from its grid cell into a small rotated stack with a count badge above a bulk-action bar, and flies back on deselect. Craft detail is object constancy \u2014 items travel from their real positions, stack rotation is fixed per depth, the badge pops on change. Hard limits \u2014 at most 3 visible stack layers, a full keyboard and screen-reader selection model underneath, no flight under reduced motion, and never a decorative pile (card-stack-hover) or free-play throw board (draggable-stickers).",
+      "description": "Build multi-selection where each selected file or photo flies from its grid cell into a small rotated stack with a count badge above a bulk-action bar, and flies back on deselect. Craft detail is object constancy — items travel from their real positions, stack rotation is fixed per depth, the badge pops on change. Hard limits — at most 3 visible stack layers, a full keyboard and screen-reader selection model underneath, no flight under reduced motion, and never a decorative pile (card-stack-hover) or free-play throw board (draggable-stickers).",
       "path": "skills/micro-interactions/multi-selection-stack"
     },
     {
       "name": "number-pop-in",
       "category": "micro-interactions",
-      "description": "Build a number pop-in or odometer digit reel \u2014 an inline UI value (balance, price, stat, cart total) changes digit by digit, each changed digit popping, or rolling in a 1em overflow-hidden window over a 0\u20139 strip (duplicated 0 for 9\u21920 wrap, gradient-masked reel depth), with a stagger instead of the whole number hard-swapping or plainly counting. Use on value change or first in-view, 500\u2013800ms per digit pop / 1.2\u20131.6s odometer roll, stagger 0.04\u20130.09s, only changed digits move, separators stay static; scroll-scrubbed odometer only for marketing stat sections. Never for headline message boards (split-flap), never announce ticking counters to screen readers, and reduced motion means the instant final value.",
+      "description": "Build a number pop-in or odometer digit reel — an inline UI value (balance, price, stat, cart total) changes digit by digit, each changed digit popping, or rolling in a 1em overflow-hidden window over a 0–9 strip (duplicated 0 for 9→0 wrap, gradient-masked reel depth), with a stagger instead of the whole number hard-swapping or plainly counting. Use on value change or first in-view, 500–800ms per digit pop / 1.2–1.6s odometer roll, stagger 0.04–0.09s, only changed digits move, separators stay static; scroll-scrubbed odometer only for marketing stat sections. Never for headline message boards (split-flap), never announce ticking counters to screen readers, and reduced motion means the instant final value.",
       "path": "skills/micro-interactions/number-pop-in"
     },
     {
       "name": "particle-feedback",
       "category": "micro-interactions",
-      "description": "Build a tiny particle burst (10\u201316 dots and strips, under 1s) from a button on repeatable success \u2014 add-to-cart, claim, task complete, copy, save \u2014 whose craft detail is causality, particles spawning on the control edge with even-spread angles plus jitter while the control recoils. Hard limits \u2014 fire only on confirmed success, never on click intent, error or destructive actions, cap live particles near 56, and never use it for toggles (like-button) or real achievements (confetti-burst).",
+      "description": "Build a tiny particle burst (10–16 dots and strips, under 1s) from a button on repeatable success — add-to-cart, claim, task complete, copy, save — whose craft detail is causality, particles spawning on the control edge with even-spread angles plus jitter while the control recoils. Hard limits — fire only on confirmed success, never on click intent, error or destructive actions, cap live particles near 56, and never use it for toggles (like-button) or real achievements (confetti-burst).",
       "path": "skills/micro-interactions/particle-feedback"
     },
     {
       "name": "password-requirements-checklist",
       "category": "micro-interactions",
-      "description": "Build a new-password field with a live requirements checklist \u2014 2\u20135 rules visible upfront in neutral pending state, each ticking live in 180\u2013240ms as it is satisfied and reverting quietly in 120\u2013160ms when broken, never red and never shaking while typing. Use for signup and password-reset forms. Requirements are hard pass/fail and separate from any strength meter, announcements fire only on threshold crossings, and a failed submit composes with error-shake naming the first unmet rule.",
+      "description": "Build a new-password field with a live requirements checklist — 2–5 rules visible upfront in neutral pending state, each ticking live in 180–240ms as it is satisfied and reverting quietly in 120–160ms when broken, never red and never shaking while typing. Use for signup and password-reset forms. Requirements are hard pass/fail and separate from any strength meter, announcements fire only on threshold crossings, and a failed submit composes with error-shake naming the first unmet rule.",
       "path": "skills/micro-interactions/password-requirements-checklist"
     },
     {
       "name": "progress-stepper",
       "category": "micro-interactions",
-      "description": "Build a multi-step progress stepper whose connector fills between completed steps \u2014 current dot morphs number to check in about 200ms, the 2px connector draws toward the next dot over 320\u2013450ms, and the next dot pops only when the fill arrives, with a faster drain on the way back. Use for checkout, onboarding and wizard flows of 3\u20136 stages. Completed steps are tappable back, upcoming steps are never skippable, and reduced motion shows the final state instantly.",
+      "description": "Build a multi-step progress stepper whose connector fills between completed steps — current dot morphs number to check in about 200ms, the 2px connector draws toward the next dot over 320–450ms, and the next dot pops only when the fill arrives, with a faster drain on the way back. Use for checkout, onboarding and wizard flows of 3–6 stages. Completed steps are tappable back, upcoming steps are never skippable, and reduced motion shows the final state instantly.",
       "path": "skills/micro-interactions/progress-stepper"
     },
     {
       "name": "selection-toolbar",
       "category": "micro-interactions",
-      "description": "Build a floating toolbar anchored to a live text selection whose craft detail is tracking the selection rect and appearing only once the selection settles \u2014 above the selection with a caret on desktop, below it on touch so it never fights the OS callout, flipping and clamping at viewport edges. Includes role toolbar with roving tabindex, Alt+F10 to focus in, Escape restoring focus and selection, and a static alternative path. Keep to 3 to 7 actions and never steal focus on appearance.",
+      "description": "Build a floating toolbar anchored to a live text selection whose craft detail is tracking the selection rect and appearing only once the selection settles — above the selection with a caret on desktop, below it on touch so it never fights the OS callout, flipping and clamping at viewport edges. Includes role toolbar with roving tabindex, Alt+F10 to focus in, Escape restoring focus and selection, and a static alternative path. Keep to 3 to 7 actions and never steal focus on appearance.",
       "path": "skills/micro-interactions/selection-toolbar"
     },
     {
       "name": "skeleton-reveal",
       "category": "micro-interactions",
-      "description": "Build a skeleton loader whose grey bones match the real layout 1:1 and hand over via a blurred cross-fade (skeleton blur 0\u21924px out in 200ms, content blur 6px\u21920 + 4px rise in 250\u2013300ms, same grid cell, zero layout shift), gated by a ~300ms show delay and 400\u2013500ms minimum display. Use for known-shape content loading (cards, lists, profiles); indeterminate status text is shimmer-text, unknown shape is a spinner, and reduced motion gets static bones with an instant swap.",
+      "description": "Build a skeleton loader whose grey bones match the real layout 1:1 and hand over via a blurred cross-fade (skeleton blur 0→4px out in 200ms, content blur 6px→0 + 4px rise in 250–300ms, same grid cell, zero layout shift), gated by a ~300ms show delay and 400–500ms minimum display. Use for known-shape content loading (cards, lists, profiles); indeterminate status text is shimmer-text, unknown shape is a spinner, and reduced motion gets static bones with an instant swap.",
       "path": "skills/micro-interactions/skeleton-reveal"
     },
     {
@@ -684,85 +684,139 @@
     {
       "name": "swipe-actions",
       "category": "micro-interactions",
-      "description": "Build swipe actions on list rows \u2014 horizontal drag slides the row 1:1 to uncover actions behind it, release under 40px springs closed, past 40px snaps open, and past 50\u201360% of row width or a flick over 0.5px per ms the primary action expands to fill and release commits it, always with an Undo toast for destructive actions. Actions are 64\u201380px, at most 3 per side, and every swipe action also exists as a real focusable button because the gesture is a shortcut, never the only path.",
+      "description": "Build swipe actions on list rows — horizontal drag slides the row 1:1 to uncover actions behind it, release under 40px springs closed, past 40px snaps open, and past 50–60% of row width or a flick over 0.5px per ms the primary action expands to fill and release commits it, always with an Undo toast for destructive actions. Actions are 64–80px, at most 3 per side, and every swipe action also exists as a real focusable button because the gesture is a shortcut, never the only path.",
       "path": "skills/micro-interactions/swipe-actions"
     },
     {
       "name": "text-state-swaps",
       "category": "micro-interactions",
-      "description": "Build a text state swap \u2014 a status line or button label (\"Processing\u2026\" \u2192 \"Transaction completed\", Save \u2192 Saved) replaces its phrase word by word, old words sliding up and blurring out while new words slide in staggered behind them, instead of a hard text cut. Use for app-state changes in labels, status lines, toast titles and step labels; exit 200\u2013280ms ease-in, enter 320\u2013450ms ease-out, enter overlapping at ~60% of exit, total 450\u2013600ms. Never per-letter (that is text-roll hover), never for paragraphs, and the swap must announce via aria-live with word spans hidden from screen readers.",
+      "description": "Build a text state swap — a status line or button label (\"Processing…\" → \"Transaction completed\", Save → Saved) replaces its phrase word by word, old words sliding up and blurring out while new words slide in staggered behind them, instead of a hard text cut. Use for app-state changes in labels, status lines, toast titles and step labels; exit 200–280ms ease-in, enter 320–450ms ease-out, enter overlapping at ~60% of exit, total 450–600ms. Never per-letter (that is text-roll hover), never for paragraphs, and the swap must announce via aria-live with word spans hidden from screen readers.",
       "path": "skills/micro-interactions/text-state-swaps"
     },
     {
       "name": "theme-switch-reveal",
       "category": "micro-interactions",
-      "description": "Build a theme toggle whose new theme ripples out as a clean circle from the toggle's exact centre using the View Transitions API \u2014 clip-path circle on the new snapshot, radius computed to the farthest corner, 420\u2013560ms ease-out, default cross-fade killed. Use for light/dark toggles in apps and sites. Never bounce the edge, never animate on page load, and always fall back to an instant finished swap when the API is missing or reduced motion is on.",
+      "description": "Build a theme toggle whose new theme ripples out as a clean circle from the toggle's exact centre using the View Transitions API — clip-path circle on the new snapshot, radius computed to the farthest corner, 420–560ms ease-out, default cross-fade killed. Use for light/dark toggles in apps and sites. Never bounce the edge, never animate on page load, and always fall back to an instant finished swap when the API is missing or reduced motion is on.",
       "path": "skills/micro-interactions/theme-switch-reveal"
     },
     {
       "name": "toast",
       "category": "micro-interactions",
-      "description": "Build toast notifications (\"Changes saved\") whose craft detail is asymmetric timing \u2014 enter slow and decelerating (350\u2013400ms, readable arrival), exit quick and accelerating (180\u2013220ms, gets out of the way), never equal. Includes stack cap 3 with depth scaling, swipe-to-dismiss with velocity threshold and wrong-direction friction, pause on hover/focus/blur/hidden-tab with remaining-time resume, and the live-region contract (role=status for confirmations, role=alert for errors only, never steal focus). Action/error toasts persist \u2014 a timed Undo is a WCAG 2.2.1 time limit.",
+      "description": "Build toast notifications (\"Changes saved\") whose craft detail is asymmetric timing — enter slow and decelerating (350–400ms, readable arrival), exit quick and accelerating (180–220ms, gets out of the way), never equal. Includes stack cap 3 with depth scaling, swipe-to-dismiss with velocity threshold and wrong-direction friction, pause on hover/focus/blur/hidden-tab with remaining-time resume, and the live-region contract (role=status for confirmations, role=alert for errors only, never steal focus). Action/error toasts persist — a timed Undo is a WCAG 2.2.1 time limit.",
       "path": "skills/micro-interactions/toast"
+    },
+    {
+      "name": "bending-photo-zoom",
+      "category": "micro-interactions",
+      "description": "Build a bending photo zoom — tap a gallery thumbnail and the same image travels to a lightbox/detail view (shared-element FLIP geometry, object permanence) while its interior bends mid-flight on a segmented WebGL plane (vertex-shader sine displacement, amplitude peaking at mid-transition and zero at both ends), settling flat into the real DOM image. Includes a labelled DOM fake fallback (skew/rotate/radius morph, no true bend) when WebGL or texture CORS fails. Use for photo galleries, portfolios and product imagery where opening one image is an occasional, deliberate act; never for frequent list navigation, icon buttons, text cards, or scale changes beyond ~5x (crossfade instead).",
+      "path": "skills/micro-interactions/bending-photo-zoom"
+    },
+    {
+      "name": "blurred-page-slide",
+      "category": "micro-interactions",
+      "description": "Build blurred page slides for app navigation — the next view slides in from the side matching navigation direction (forward from the right, back from the left) with a transient blur peaking at 6-12px mid-slide and sharpening on arrival, while the outgoing view slides the opposite way, dims and blurs out at about 75% of the enter duration. View Transitions API first (named stage or root snapshots, mix-blend-mode normal opaque stack, forward/back types), two-panel WAAPI fallback with identical keyframes. 280-400ms, 24-60px partial travel, cubic-bezier(.22,1,.36,1), reveal gate for entrance staggers, mid-transition clicks ignored, modifier clicks untouched; reduced motion is a cut or 140ms crossfade. Never a marketing page wipe, never blur left on live text.",
+      "path": "skills/micro-interactions/blurred-page-slide"
+    },
+    {
+      "name": "rim-glow-button",
+      "category": "micro-interactions",
+      "description": "Build a rim-glow button — a 1.5-3px conic-gradient border whose angle is animated via a registered @property custom property (3s linear infinite for a button, 4s for a card, seam closed by matching first/last stops), with a blurred copy of the same gradient behind it as a synced glow (inset 6px, blur 10-16px, opacity 0.55-0.6), plus a beam variant (mostly transparent conic, one short bright arc travelling the rim, mask-composite ring for translucent fills) and a static-gradient fallback where @property is unsupported. Use for one primary CTA (max 1-2 per screen); never as the focus indicator, never under 2s per revolution, and reduced motion gets a static rim.",
+      "path": "skills/micro-interactions/rim-glow-button"
+    },
+    {
+      "name": "magnetic-slider",
+      "category": "micro-interactions",
+      "description": "Build a magnetic slider — a settings slider whose thumb is pulled to meaningful values instead of landing anywhere. Two models with a router - (A) discrete detents, drag free and on release spring/tween the thumb to the nearest setting (quality, fan speed, text size), and (B) magnetic snapPoints, a continuous value that sticks within an 8-10px radius of round values (0/25/50/75/100) with hysteresis on leave and is free everywhere else. Pointer capture, ticks, readout bubble, tick pulse on pass, full keyboard/ARIA slider semantics, 44px touch target, paired number input for precise entry, reduced-motion instant snap. Never for precise continuous values with no meaningful stops, or as a progress/step display.",
+      "path": "skills/micro-interactions/magnetic-slider"
+    },
+    {
+      "name": "fast-exit-modal",
+      "category": "micro-interactions",
+      "description": "Build modals, drawers, popovers and tooltips with asymmetric enter/exit timing — enter brings new information so it is longer and decelerates (modal 280ms ease-out, scale .96→1 + translateY 12px→0, backdrop fades first), exit is a decision already made so it is ~25% faster, accelerates away, travels less, disables interaction immediately and returns focus to the trigger (modal 200ms). Native <dialog> + WAAPI, exit animation runs before close(), interruptible in both directions, Esc/backdrop/close all share one exit path. Use as the default timing system for overlays; never animate command palettes or other high-frequency keyboard surfaces, never scale from 0, never make exit slower than enter.",
+      "path": "skills/micro-interactions/fast-exit-modal"
+    },
+    {
+      "name": "traveling-tooltip",
+      "category": "micro-interactions",
+      "description": "Build one shared tooltip for a toolbar or icon group that stays alive and glides + resizes between triggers instead of closing and reopening — open delay 150–450ms, glide 250–350ms, directional label cross-slide, close grace 200–300ms, Esc to dismiss, aria-label on every trigger. Use for dense icon toolbars with short non-interactive labels; never for interactive or long content (that is a popover), never as the only carrier of essential information.",
+      "path": "skills/micro-interactions/traveling-tooltip"
+    },
+    {
+      "name": "drag-reorder",
+      "category": "micro-interactions",
+      "description": "Build a gap-opening drag-to-reorder list — the held row follows the pointer exactly with a 1.03 lift, neighbours slide one slot (transform only, 200–300ms) as the held row crosses their middle so the landing gap travels with the drag, order commits on drop with a FLIP clear, Esc cancels free. Full keyboard parity (Space pick up, arrows move, Space drop) with live-region position announcements. One vertical list is the core; grids and cross-list drag are extensions.",
+      "path": "skills/micro-interactions/drag-reorder"
+    },
+    {
+      "name": "gravity-dissolve",
+      "category": "micro-interactions",
+      "description": "Build a delete/dismiss dissolve where a photo or card breaks into its own sampled pixels and falls away with accelerating gravity (900–1600ms, grain 3–5px, release sweep, particle cap ~8–15k on phone) while the layout slot collapses and an undo toast restores it. State commits immediately — the animation never delays delete or undo. Destructive actions only, always with undo; never on every delete in dense lists. Hero portrait atomising is grain-dissolve-reveal, input text evaporating is input-clear-dissolve.",
+      "path": "skills/micro-interactions/gravity-dissolve"
+    },
+    {
+      "name": "avatar-system",
+      "category": "micro-interactions",
+      "description": "Build a complete avatar identity system — photo with initials fallback on a hash-stable colour (same person, same colour everywhere), circle for people and rounded square for teams/workspaces, fixed sizes 24/32/40/64px with initials at 40% of diameter (single initial at 24px), overlapping stacks at ~30% with 2px surface ring and +N overflow after 4, status dot one-quarter diameter bottom-right with ring. Initials meet WCAG 4.5:1 contrast on their background; presence is never colour alone. The hover-lift motion layer on a stack is avatar-group-hover.",
+      "path": "skills/micro-interactions/avatar-system"
     },
     {
       "name": "reveal-footer",
       "category": "preloaders-transitions",
-      "description": "Build a reveal footer (curtain footer) \u2014 the page's main content slides up at the end of scroll to uncover a footer parked behind it, designed as a destination with a giant contact line. Use for the closing section of agency, portfolio and studio landing pages. Hard limits: footer must be shorter than the viewport, curtain disabled below 768px, and never reveal a generic link-dump footer.",
+      "description": "Build a reveal footer (curtain footer) — the page's main content slides up at the end of scroll to uncover a footer parked behind it, designed as a destination with a giant contact line. Use for the closing section of agency, portfolio and studio landing pages. Hard limits: footer must be shorter than the viewport, curtain disabled below 768px, and never reveal a generic link-dump footer.",
       "path": "skills/preloaders-transitions/reveal-footer"
     },
     {
       "name": "curved-wipe",
       "category": "preloaders-transitions",
-      "description": "Build a curved wipe transition \u2014 a full-screen sheet with a bulging curved edge that covers the page, swaps the content at full cover, then leaves with the curve reversed, the destination name shown on the sheet during the hold. Use for page transitions and preloader exits on agency/portfolio sites. Hard limits: the full cycle is ~2.2s (0.9s is one leg, not the whole transition), the bulge itself must animate, content swaps only at full cover, and under reduced motion there is no sheet travel at all \u2014 a crossfade instead.",
+      "description": "Build a curved wipe transition — a full-screen sheet with a bulging curved edge that covers the page, swaps the content at full cover, then leaves with the curve reversed, the destination name shown on the sheet during the hold. Use for page transitions and preloader exits on agency/portfolio sites. Hard limits: the full cycle is ~2.2s (0.9s is one leg, not the whole transition), the bulge itself must animate, content swaps only at full cover, and under reduced motion there is no sheet travel at all — a crossfade instead.",
       "path": "skills/preloaders-transitions/curved-wipe"
     },
     {
       "name": "ascii-preloader",
       "category": "preloaders-transitions",
-      "description": "Build an ASCII-art preloader that prints a brand mark top-down like a line printer \u2014 source rasterised to a character grid (luminance ramp, 0.5 row squash), every cell given one fixed seeded threshold (row + jitter + luminance) so the print front is ragged but never reshuffles, cells inking in through a develop ramp, one honest progress number from real asset promises plus document.fonts.ready driving both the art and a tabular % counter, hard deadline, once-per-session guard, exit reveal to the real hero already in the DOM underneath, finished art under reduced motion. One intro gate per site; decorative art, progress exposed accessibly.",
+      "description": "Build an ASCII-art preloader that prints a brand mark top-down like a line printer — source rasterised to a character grid (luminance ramp, 0.5 row squash), every cell given one fixed seeded threshold (row + jitter + luminance) so the print front is ragged but never reshuffles, cells inking in through a develop ramp, one honest progress number from real asset promises plus document.fonts.ready driving both the art and a tabular % counter, hard deadline, once-per-session guard, exit reveal to the real hero already in the DOM underneath, finished art under reduced motion. One intro gate per site; decorative art, progress exposed accessibly.",
       "path": "skills/preloaders-transitions/ascii-preloader"
     },
     {
       "name": "brushstroke-transition",
       "category": "preloaders-transitions",
-      "description": "Build a brushstroke transition \u2014 a pinned full-screen stage where each destination painting is brushed over the previous one as you scroll, through a textured dry-brush SVG mask (9\u201313 diagonal strokes \u00d7 10\u201314 hairs, dashoffset scrubbed, turbulence roughness), 3\u20135 destinations, ~100\u2013140vh of scroll per transition split ~70% wipe / ~30% hold, captions swapping against the brush front, and NO opacity crossfade anywhere. Use for editorial destination/chapter series (travel, portfolio chapters, lookbooks). Reduced motion or no JS = static stacked image+caption sections, no pin. Not a card-grid reveal (Mask Reveal) and not a hover split (Hero Hover Crack Reveal).",
+      "description": "Build a brushstroke transition — a pinned full-screen stage where each destination painting is brushed over the previous one as you scroll, through a textured dry-brush SVG mask (9–13 diagonal strokes × 10–14 hairs, dashoffset scrubbed, turbulence roughness), 3–5 destinations, ~100–140vh of scroll per transition split ~70% wipe / ~30% hold, captions swapping against the brush front, and NO opacity crossfade anywhere. Use for editorial destination/chapter series (travel, portfolio chapters, lookbooks). Reduced motion or no JS = static stacked image+caption sections, no pin. Not a card-grid reveal (Mask Reveal) and not a hover split (Hero Hover Crack Reveal).",
       "path": "skills/preloaders-transitions/brushstroke-transition"
     },
     {
       "name": "card-preloader",
       "category": "preloaders-transitions",
-      "description": "Build a card-pile intro preloader \u2014 a fixed curtain over the real hero already in the DOM, 5\u20138 photo cards dropping one by one from above the viewport into a tilted pile (gravity ease-in, tiny settle bounce, shadow landing with each card) while a 000\u2192100 counter climbs, then the pile shrinks and the curtain lifts by clip-path into the hero entrance. Progress is honest, inherited from ascii-preloader \u2014 driven by real asset promises and fonts.ready, display eased and capped at 99 until actually ready, hard deadline 2.5\u20134s, once per session, decode gate so no card drops empty, skip control, finished-pile fade under reduced motion. One intro gate per site, never both preloaders; total intro \u2264 ~4s.",
+      "description": "Build a card-pile intro preloader — a fixed curtain over the real hero already in the DOM, 5–8 photo cards dropping one by one from above the viewport into a tilted pile (gravity ease-in, tiny settle bounce, shadow landing with each card) while a 000→100 counter climbs, then the pile shrinks and the curtain lifts by clip-path into the hero entrance. Progress is honest, inherited from ascii-preloader — driven by real asset promises and fonts.ready, display eased and capped at 99 until actually ready, hard deadline 2.5–4s, once per session, decode gate so no card drops empty, skip control, finished-pile fade under reduced motion. One intro gate per site, never both preloaders; total intro ≤ ~4s.",
       "path": "skills/preloaders-transitions/card-preloader"
     },
     {
       "name": "colour-flood-transition",
       "category": "preloaders-transitions",
-      "description": "Build a colour flood transition \u2014 paint floods radially out of a causal origin (bucket, clicked swatch/card, tap point) with a noise-displaced paint edge, and the flood colour becomes the destination page itself, with no drain leg. Use for major navigation or product/colourway changes where each destination owns a colour and arrival should feel physical. HARD LIMIT \u2014 all three are mandatory: (1) radial flood from a causal origin, (2) noise-displaced edge (feTurbulence + feDisplacementMap), (3) flood colour === destination background, no drain. A plain expanding clip-path circle interstitial is NOT this skill; use Curved Wipe instead. Flood 0.8\u20131.1s; reduced motion gets a fade or instant swap, never a slower flood.",
+      "description": "Build a colour flood transition — paint floods radially out of a causal origin (bucket, clicked swatch/card, tap point) with a noise-displaced paint edge, and the flood colour becomes the destination page itself, with no drain leg. Use for major navigation or product/colourway changes where each destination owns a colour and arrival should feel physical. HARD LIMIT — all three are mandatory: (1) radial flood from a causal origin, (2) noise-displaced edge (feTurbulence + feDisplacementMap), (3) flood colour === destination background, no drain. A plain expanding clip-path circle interstitial is NOT this skill; use Curved Wipe instead. Flood 0.8–1.1s; reduced motion gets a fade or instant swap, never a slower flood.",
       "path": "skills/preloaders-transitions/colour-flood-transition"
     },
     {
       "name": "pixel-wipe",
       "category": "preloaders-transitions",
-      "description": "Build a pixel wipe page/scene transition \u2014 an opaque grid of square cells covers the frame in a ragged wave (directional delay front plus 25\u201345% per-cell jitter), content swaps at full cover, cells reveal the new scene; cover leg 0.55\u20130.85s, total cycle 1.2\u20131.9s, 48\u201372px cells capped at ~900 nodes. One transition language per site; never delay requested content beyond ~1s to first reveal; reduced motion gets instant swap or \u2264200ms crossfade.",
+      "description": "Build a pixel wipe page/scene transition — an opaque grid of square cells covers the frame in a ragged wave (directional delay front plus 25–45% per-cell jitter), content swaps at full cover, cells reveal the new scene; cover leg 0.55–0.85s, total cycle 1.2–1.9s, 48–72px cells capped at ~900 nodes. One transition language per site; never delay requested content beyond ~1s to first reveal; reduced motion gets instant swap or ≤200ms crossfade.",
       "path": "skills/preloaders-transitions/pixel-wipe"
     },
     {
       "name": "3d-product-flip",
       "category": "product-3d",
-      "description": "Build a 3D product flip \u2014 hover, focus, or tap rotates a product exactly 180\u00b0 around its vertical axis to show its back label, ingredients, or specs. Use on a product hero or small curated grid to answer \"what's on the back?\" Grid-safe and cheap (one CSS transition, no JS required); ingredients repeated as real HTML text; reduced motion cross-fades instead of rotating.",
+      "description": "Build a 3D product flip — hover, focus, or tap rotates a product exactly 180° around its vertical axis to show its back label, ingredients, or specs. Use on a product hero or small curated grid to answer \"what's on the back?\" Grid-safe and cheap (one CSS transition, no JS required); ingredients repeated as real HTML text; reduced motion cross-fades instead of rotating.",
       "path": "skills/product-3d/3d-product-flip"
     },
     {
       "name": "bloom-glow",
       "category": "product-3d",
-      "description": "Build a dark hero where one emissive orb/core bleeds real light into the surrounding darkness \u2014 halo spilling over nearby edges and type \u2014 using a Three.js EffectComposer chain (RenderPass \u2192 UnrealBloomPass \u2192 OutputPass) with HDR threshold discipline so only the orb blooms. Use when a glowing object must light its scene, not merely sit on a backdrop. Limits \u2014 one composer per page, fill-bound on phones, headline kept outside the halo or strength capped; a backdrop-only ambience is ambient-shader-background, an additive sprite sun is solar-swell.",
+      "description": "Build a dark hero where one emissive orb/core bleeds real light into the surrounding darkness — halo spilling over nearby edges and type — using a Three.js EffectComposer chain (RenderPass → UnrealBloomPass → OutputPass) with HDR threshold discipline so only the orb blooms. Use when a glowing object must light its scene, not merely sit on a backdrop. Limits — one composer per page, fill-bound on phones, headline kept outside the halo or strength capped; a backdrop-only ambience is ambient-shader-background, an additive sprite sun is solar-swell.",
       "path": "skills/product-3d/bloom-glow"
     },
     {
       "name": "card-at-sea",
       "category": "product-3d",
-      "description": "Build a card-at-sea hero \u2014 a debit/product card surfaces through a Gerstner-wave ocean, half-submerged, bobbing and rolling on the same wave function the eye sees (buoyancy coupling), tilting to pointer/touch with a wet glare and foam at the waterline. Hard limits \u2014 environment is the hero (card alone is holographic-card), steepness sum under 1 or the surface folds, one heavy hero, no planar reflection pass, static half-surfaced frame under reduced motion.",
+      "description": "Build a card-at-sea hero — a debit/product card surfaces through a Gerstner-wave ocean, half-submerged, bobbing and rolling on the same wave function the eye sees (buoyancy coupling), tilting to pointer/touch with a wet glare and foam at the waterline. Hard limits — environment is the hero (card alone is holographic-card), steepness sum under 1 or the surface folds, one heavy hero, no planar reflection pass, static half-surfaced frame under reduced motion.",
       "path": "skills/product-3d/card-at-sea"
     },
     {
@@ -774,37 +828,37 @@
     {
       "name": "object-click-momentum",
       "category": "product-3d",
-      "description": "Build an object click momentum toy \u2014 one hero object on a visible tether you grab, throw, and watch get yanked home with elastic recoil and overshoot. Use for a playable hero/mascot moment that manufactures dwell time. One object, one anchor, one stage; hand-rolled spring + Verlet rope; reduced motion = static composed pose with no recoil oscillation and no idle bob.",
+      "description": "Build an object click momentum toy — one hero object on a visible tether you grab, throw, and watch get yanked home with elastic recoil and overshoot. Use for a playable hero/mascot moment that manufactures dwell time. One object, one anchor, one stage; hand-rolled spring + Verlet rope; reduced motion = static composed pose with no recoil oscillation and no idle bob.",
       "path": "skills/product-3d/object-click-momentum"
     },
     {
       "name": "photo-configurator",
       "category": "product-3d",
-      "description": "Configure a product from flat photos with no 3D model \u2014 a transparent product photo plus normal/depth map on a dense plane, vertices displaced along the camera ray so the rest pose is unchanged and parallax appears only when the camera moves; wrapped key light, strip light, rim light from the alpha edge and highlight rolloff in one shader; finishes repainted via a hue/saturation soft mask in photo colour space with shade=maxChannel^1.25, white highlights preserved, panel/trim masks for light-coloured subjects, finish amount gliding between colours; lighting looks stored as one lerped value-object; focus blend from line-up to configurator with DOM buttons projected onto items; portrait fit by iterative camera step-back. Use when only studio photos exist (vehicles, bottles, shoes, bags) and the client wants colour/finish configuration, studio lighting looks and a line-up-to-configurator journey. Limits - one hero angle per photo, no true orbit, repaint only within masked panels, flat photo fallback always shippable.",
+      "description": "Configure a product from flat photos with no 3D model — a transparent product photo plus normal/depth map on a dense plane, vertices displaced along the camera ray so the rest pose is unchanged and parallax appears only when the camera moves; wrapped key light, strip light, rim light from the alpha edge and highlight rolloff in one shader; finishes repainted via a hue/saturation soft mask in photo colour space with shade=maxChannel^1.25, white highlights preserved, panel/trim masks for light-coloured subjects, finish amount gliding between colours; lighting looks stored as one lerped value-object; focus blend from line-up to configurator with DOM buttons projected onto items; portrait fit by iterative camera step-back. Use when only studio photos exist (vehicles, bottles, shoes, bags) and the client wants colour/finish configuration, studio lighting looks and a line-up-to-configurator journey. Limits - one hero angle per photo, no true orbit, repaint only within masked panels, flat photo fallback always shippable.",
       "path": "skills/product-3d/photo-configurator"
     },
     {
       "name": "product-pour",
       "category": "product-3d",
-      "description": "Build a product pour / liquid-fill hero \u2014 liquid pours from above into a traced product silhouette (bottle, can, glass, jar) and fills it with a live wave surface, level rising because of the pour, tapered wobbling stream with impact ripple sync, flavour switches draining and refilling in the new colour. Surface tiers flat rect / sine wave (default, amplitude 4-10px) / spring columns (48 desktop, 24 coarse, tension 0.021, damping 0.968); scroll fill 0.08 to 0.86 over ~1.8 viewport heights or load-in 1.2-2.0s to rest 0.55-0.75; reduced motion is a designed still at rest level 0.55, never empty, never mid-pour. One liquid hero per viewport.",
+      "description": "Build a product pour / liquid-fill hero — liquid pours from above into a traced product silhouette (bottle, can, glass, jar) and fills it with a live wave surface, level rising because of the pour, tapered wobbling stream with impact ripple sync, flavour switches draining and refilling in the new colour. Surface tiers flat rect / sine wave (default, amplitude 4-10px) / spring columns (48 desktop, 24 coarse, tension 0.021, damping 0.968); scroll fill 0.08 to 0.86 over ~1.8 viewport heights or load-in 1.2-2.0s to rest 0.55-0.75; reduced motion is a designed still at rest level 0.55, never empty, never mid-pour. One liquid hero per viewport.",
       "path": "skills/product-3d/product-pour"
     },
     {
       "name": "radial-product-table",
       "category": "product-3d",
-      "description": "Build a rotating table / radial picker \u2014 product items placed on a circle, the table counter-rotates while each item counter-rotates to stay upright, drag with snap-to-item, progressive image swap after decode \u2014 plus a build-your-own tray where adding drops the item onto the next free spot with a bounce, an xN badge counts duplicates, a live ticket total updates, and the summary carries into the booking/checkout form as a pre-order line; all driven by one small state store (subscribe/render, no framework required). Use for menus, build-a-box, gift sets, tasting selections and any pick-several-from-a-ring flow. Limits - 5-9 items on the ring, tray spots fixed and finite, prices always real DOM text, full keyboard/list fallback, no drag-only interaction.",
+      "description": "Build a rotating table / radial picker — product items placed on a circle, the table counter-rotates while each item counter-rotates to stay upright, drag with snap-to-item, progressive image swap after decode — plus a build-your-own tray where adding drops the item onto the next free spot with a bounce, an xN badge counts duplicates, a live ticket total updates, and the summary carries into the booking/checkout form as a pre-order line; all driven by one small state store (subscribe/render, no framework required). Use for menus, build-a-box, gift sets, tasting selections and any pick-several-from-a-ring flow. Limits - 5-9 items on the ring, tray spots fixed and finite, prices always real DOM text, full keyboard/list fallback, no drag-only interaction.",
       "path": "skills/product-3d/radial-product-table"
     },
     {
       "name": "seat-picker-3d",
       "category": "product-3d",
-      "description": "Build a best-seats finder plus 3D venue camera for cinemas, theatres and stadiums \u2014 scan rows \u00d7 contiguous windows, skip sold seats, aisle-crossing windows and couple-splitting gaps, score = centre distance \u00d7 1.2 + sweet-spot row distance; camera clamped inside walls/ceiling and above seats, straight-line moves only (curved paths clip geometry), presets for overview / balcony / bird's-eye / from-seat, view-from-seat preview, screen video faded when off-axis; flow aerial \u2192 stand \u2192 block \u2192 seat \u2192 view. A complete 2D seat map fallback is mandatory for accessibility and booking completion \u2014 the 3D view never gates purchase.",
+      "description": "Build a best-seats finder plus 3D venue camera for cinemas, theatres and stadiums — scan rows × contiguous windows, skip sold seats, aisle-crossing windows and couple-splitting gaps, score = centre distance × 1.2 + sweet-spot row distance; camera clamped inside walls/ceiling and above seats, straight-line moves only (curved paths clip geometry), presets for overview / balcony / bird's-eye / from-seat, view-from-seat preview, screen video faded when off-axis; flow aerial → stand → block → seat → view. A complete 2D seat map fallback is mandatory for accessibility and booking completion — the 3D view never gates purchase.",
       "path": "skills/product-3d/seat-picker-3d"
     },
     {
       "name": "voronoi-shatter",
       "category": "product-3d",
-      "description": "Break a headline or image plate into Voronoi glass shards that fly from an impact point and heal seam-free \u2014 ring-distributed seeds with Lloyd relaxation, bounding-box clip-path shards inflated 0.5px, one impact number driving throw, spin, z and edge-light, underdamped spring return rim-inward with snap-to-zero. 44 shards default (12-96 clamp), fixed pattern seed, tap or Enter to strike, whole plate with no shards under reduced motion or no-JS. One plate per page; headline readable at rest always.",
+      "description": "Break a headline or image plate into Voronoi glass shards that fly from an impact point and heal seam-free — ring-distributed seeds with Lloyd relaxation, bounding-box clip-path shards inflated 0.5px, one impact number driving throw, spin, z and edge-light, underdamped spring return rim-inward with snap-to-zero. 44 shards default (12-96 clamp), fixed pattern seed, tap or Enter to strike, whole plate with no shards under reduced motion or no-JS. One plate per page; headline readable at rest always.",
       "path": "skills/product-3d/voronoi-shatter"
     }
   ]

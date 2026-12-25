@@ -3,7 +3,7 @@
   "bin": {
     "webdesign-ui-ux-skill": "cli.js"
   },
-  "description": "134 installable web design, UI and UX skills for AI coding agents \u2014 colour palettes, font pairing, design systems, WebGL heroes, scroll effects, micro-interactions and security audit. Type / to use.",
+  "description": "143 installable web design, UI and UX skills for AI coding agents — colour palettes, font pairing, design systems, WebGL heroes, scroll effects, micro-interactions and security audit. Type / to use.",
   "engines": {
     "node": ">=18"
   },
@@ -30,7 +30,7 @@
   ],
   "license": "MIT",
   "name": "webdesign-ui-ux-skill",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/thisaraMadhusanka/Website-ui-ux-skills.git"
